@@ -888,7 +888,7 @@ namespace Utilities
 
         public void ExportDataSetToExcell(DataSet dataSet)
         {
-            Microsoft.Office.Interop.Excel.ApplicationClass ExcelApp = new Microsoft.Office.Interop.Excel.ApplicationClass();
+            Microsoft.Office.Interop.Excel.Application ExcelApp = new Microsoft.Office.Interop.Excel.Application();
             Workbook xlWorkbook = ExcelApp.Workbooks.Add(Microsoft.Office.Interop.Excel.XlWBATemplate.xlWBATWorksheet);
 
             DataTableCollection collection = dataSet.Tables;
