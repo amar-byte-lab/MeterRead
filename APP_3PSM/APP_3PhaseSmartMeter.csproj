@@ -1,0 +1,624 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{3482BEF5-6642-430B-ADE4-1A7F62658E18}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>APP_3Phase</RootNamespace>
+    <AssemblyName>SM310</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>%24/LG/AMP/India/1P &amp; 3P Common Tools/DLMS Power Tool/DEV/PowerTool2019/MAIN/SRC/APP_3PSM</SccProjectName>
+    <SccLocalPath>.</SccLocalPath>
+    <SccAuxPath>https://global.tfs.landisgyr.net/tfs/defaultcollection</SccAuxPath>
+    <SccProvider>{4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}</SccProvider>
+    <ApplicationIcon>
+    </ApplicationIcon>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Design" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClsFactoryConfigurabelity.cs" />
+    <Compile Include="FormProgramming\frmBaudRate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmBaudRate.designer.cs">
+      <DependentUpon>frmBaudRate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmCTPT.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmCTPT.Designer.cs">
+      <DependentUpon>frmCTPT.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmAdHocDisplayDataReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmAdHocDisplayDataReadout.designer.cs">
+      <DependentUpon>frmAdHocDisplayDataReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmHRDataReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmHRDataReadout.Designer.cs">
+      <DependentUpon>frmHRDataReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmAnomaly.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmAnomaly.Designer.cs">
+      <DependentUpon>frmAnomaly.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmPhasorProfileReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmPhasorProfileReadout.Designer.cs">
+      <DependentUpon>frmPhasorProfileReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Others\frmExportCSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Others\frmExportCSV.Designer.cs">
+      <DependentUpon>frmExportCSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Others\frmschdulefile.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Others\frmschdulefile.Designer.cs">
+      <DependentUpon>frmschdulefile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phasor\DataElement.cs" />
+    <Compile Include="FormActions\OTAInterface.cs" />
+    <Compile Include="FormProgramming\frmCalibrationMethods.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmCalibrationMethods.Designer.cs">
+      <DependentUpon>frmCalibrationMethods.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmConfiguration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmConfiguration.designer.cs">
+      <DependentUpon>frmConfiguration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmCPP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmCPP.Designer.cs">
+      <DependentUpon>frmCPP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMeterCalibration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMeterCalibration.Designer.cs">
+      <DependentUpon>FrmMeterCalibration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmMeterID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmMeterID.Designer.cs">
+      <DependentUpon>frmMeterID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmMeterLock.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmMeterLock.Designer.cs">
+      <DependentUpon>frmMeterLock.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmMfgData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmMfgData.designer.cs">
+      <DependentUpon>frmMfgData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmNominalVoltage.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmNominalVoltage.Designer.cs">
+      <DependentUpon>frmNominalVoltage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmAnalysisReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmAnalysisReport.designer.cs">
+      <DependentUpon>frmAnalysisReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phasor\DLMSCommand.cs" />
+    <Compile Include="Phasor\ExtendedBinaryReader.cs" />
+    <Compile Include="Phasor\frmPhasor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Phasor\frmPhasor.Designer.cs">
+      <DependentUpon>frmPhasor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmReadProfileGeneric.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmReadProfileGeneric.designer.cs">
+      <DependentUpon>frmReadProfileGeneric.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmTamperEventCode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmTamperEventCode.designer.cs">
+      <DependentUpon>frmTamperEventCode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmInstantaneousDataReadout_C.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmInstantaneousDataReadout_C.designer.cs">
+      <DependentUpon>frmInstantaneousDataReadout_C.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmNamePlate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmNamePlate.designer.cs">
+      <DependentUpon>frmNamePlate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmTOUPriceSlab.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmTOUPriceSlab.Designer.cs">
+      <DependentUpon>frmTOUPriceSlab.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmBillingDataReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmBillingDataReadout.Designer.cs">
+      <DependentUpon>frmBillingDataReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmDailyProfileDataReadoutLog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmDailyProfileDataReadoutLog.designer.cs">
+      <DependentUpon>frmDailyProfileDataReadoutLog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmInstantaneousDataReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmInstantaneousDataReadout.Designer.cs">
+      <DependentUpon>frmInstantaneousDataReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmLoadSurveyDataReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmLoadSurveyDataReadout.Designer.cs">
+      <DependentUpon>frmLoadSurveyDataReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmReadPCBAStatus.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmReadPCBAStatus.Designer.cs">
+      <DependentUpon>frmReadPCBAStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmReadoutAll.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmReadoutAll.Designer.cs">
+      <DependentUpon>frmReadoutAll.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmScalarUnitReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmScalarUnitReadout.Designer.cs">
+      <DependentUpon>frmScalarUnitReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormReadouts\frmTamperDataReadout.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormReadouts\frmTamperDataReadout.Designer.cs">
+      <DependentUpon>frmTamperDataReadout.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmTamperConfiguration.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmTamperConfiguration.designer.cs">
+      <DependentUpon>frmTamperConfiguration.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phasor\LNGGridControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Phasor\LNGGridControl.designer.cs">
+      <DependentUpon>LNGGridControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phasor\Parser.cs" />
+    <Compile Include="Phasor\PhasorDiagram.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Phasor\PhasorDiagram.designer.cs">
+      <DependentUpon>PhasorDiagram.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phasor\GenerateEntity.cs" />
+    <Compile Include="ImageTransfer.cs" />
+    <Compile Include="Initialisation\frmImageTransfer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Initialisation\frmImageTransfer.Designer.cs">
+      <DependentUpon>frmImageTransfer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmMeterRTC.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmMeterRTC.Designer.cs">
+      <DependentUpon>frmMeterRTC.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DLMSInterfaceClass.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLMSInterfaceClass.Designer.cs">
+      <DependentUpon>DLMSInterfaceClass.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DLMSMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DLMSMain.designer.cs">
+      <DependentUpon>DLMSMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GUIFunction.cs" />
+    <Compile Include="HostControllerReset.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HostControllerReset.Designer.cs">
+      <DependentUpon>HostControllerReset.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phasor\LNGLabel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Phasor\MeterDataPacket.cs" />
+    <Compile Include="mycrc.cs" />
+    <Compile Include="Phasor\Phasor.cs" />
+    <Compile Include="Phasor\PhasorDataPacketStructure.cs" />
+    <Compile Include="Phasor\PhasorEntity.cs" />
+    <Compile Include="Phasor\ProfileData.cs" />
+    <Compile Include="Phasor\Serializer.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormProgramming\frmBaudRate.resx">
+      <DependentUpon>frmBaudRate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmCalibrationMethods.resx">
+      <DependentUpon>frmCalibrationMethods.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmConfiguration.resx">
+      <DependentUpon>frmConfiguration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmCPP.resx">
+      <DependentUpon>frmCPP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmCTPT.resx">
+      <DependentUpon>frmCTPT.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\FrmMeterCalibration.resx">
+      <DependentUpon>FrmMeterCalibration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmMeterID.resx">
+      <DependentUpon>frmMeterID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmMeterLock.resx">
+      <DependentUpon>frmMeterLock.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmMfgData.resx">
+      <DependentUpon>frmMfgData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmNominalVoltage.resx">
+      <DependentUpon>frmNominalVoltage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmAdHocDisplayDataReadout.resx">
+      <DependentUpon>frmAdHocDisplayDataReadout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmAnalysisReport.resx">
+      <DependentUpon>frmAnalysisReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmHRDataReadout.resx">
+      <DependentUpon>frmHRDataReadout.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmAnomaly.resx">
+      <DependentUpon>frmAnomaly.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmPhasorProfileReadout.resx">
+      <DependentUpon>frmPhasorProfileReadout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Others\frmExportCSV.resx">
+      <DependentUpon>frmExportCSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Others\frmschdulefile.resx">
+      <DependentUpon>frmschdulefile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Phasor\frmPhasor.resx">
+      <DependentUpon>frmPhasor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmReadProfileGeneric.resx">
+      <DependentUpon>frmReadProfileGeneric.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmTamperEventCode.resx">
+      <DependentUpon>frmTamperEventCode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmInstantaneousDataReadout_C.resx">
+      <DependentUpon>frmInstantaneousDataReadout_C.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmNamePlate.resx">
+      <DependentUpon>frmNamePlate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmTOUPriceSlab.resx">
+      <DependentUpon>frmTOUPriceSlab.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmBillingDataReadout.resx">
+      <DependentUpon>frmBillingDataReadout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmDailyProfileDataReadoutLog.resx">
+      <DependentUpon>frmDailyProfileDataReadoutLog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmInstantaneousDataReadout.resx">
+      <DependentUpon>frmInstantaneousDataReadout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmLoadSurveyDataReadout.resx">
+      <DependentUpon>frmLoadSurveyDataReadout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmReadPCBAStatus.resx">
+      <DependentUpon>frmReadPCBAStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmReadoutAll.resx">
+      <DependentUpon>frmReadoutAll.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmScalarUnitReadout.resx">
+      <DependentUpon>frmScalarUnitReadout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormReadouts\frmTamperDataReadout.resx">
+      <DependentUpon>frmTamperDataReadout.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmTamperConfiguration.resx">
+      <DependentUpon>frmTamperConfiguration.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Phasor\LNGGridControl.resx">
+      <DependentUpon>LNGGridControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Phasor\PhasorDiagram.resx">
+      <DependentUpon>PhasorDiagram.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Initialisation\frmImageTransfer.resx">
+      <DependentUpon>frmImageTransfer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmMeterRTC.resx">
+      <DependentUpon>frmMeterRTC.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DLMSInterfaceClass.resx">
+      <DependentUpon>DLMSInterfaceClass.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DLMSMain.resx">
+      <DependentUpon>DLMSMain.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HostControllerReset.resx">
+      <DependentUpon>HostControllerReset.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resource1.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resource1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MeterTypeAndCommMode.resx">
+      <DependentUpon>MeterTypeAndCommMode.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="SerialPortSettings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>SerialPortSettings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Resource1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resource1.resx</DependentUpon>
+    </Compile>
+    <Compile Include="MeterTypeAndCommMode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MeterTypeAndCommMode.Designer.cs">
+      <DependentUpon>MeterTypeAndCommMode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SerialPortSettings.cs" />
+    <Compile Include="SerialPortSettings.Designer.cs">
+      <DependentUpon>SerialPortSettings.settings</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Settings1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+      <DependentUpon>Settings1.settings</DependentUpon>
+    </Compile>
+    <Compile Include="specialdaystable.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ApplicationInterface\ApplicationInterface.csproj">
+      <Project>{39A51A7D-3B0D-432B-8F3C-3336AAD9DE2A}</Project>
+      <Name>ApplicationInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\APP_1PSM\APP_1PhaseSmartMeter.csproj">
+      <Project>{f96f7b77-5a0f-42e6-9800-09f60d7c1461}</Project>
+      <Name>APP_1PhaseSmartMeter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\APP_3PNonSM\APP_3PhaseDLMS.csproj">
+      <Project>{22f54ccc-4fed-41c7-ade6-db36217ad4d9}</Project>
+      <Name>APP_3PhaseDLMS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\APP_1PNonSM\APP_1PhaseDLMS.csproj">
+      <Project>{C177393F-EAD0-481E-A73D-1CFBB1CB85CF}</Project>
+      <Name>APP_1PhaseDLMS</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DLMSLIB\DLMSLIB.csproj">
+      <Project>{8C3587A9-7A26-43B8-9D12-3F5934740528}</Project>
+      <Name>DLMSLIB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LicenseKeyGenerator\LicenseKeyGenerator.csproj">
+      <Project>{3a1a3512-d85f-4a97-8e18-972be22df669}</Project>
+      <Name>LicenseKeyGenerator</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SerialCommunication\SerialCommunication.csproj">
+      <Project>{D8A3C316-50FF-4960-A9A4-3B5AF82DC024}</Project>
+      <Name>SerialCommunication</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SystemSecurityLibrary\SystemSecurityLibrary.csproj">
+      <Project>{b66a59f1-70b1-4546-9064-198c5672beee}</Project>
+      <Name>SystemSecurityLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utilities\Utilities.csproj">
+      <Project>{1C998CF6-4BD7-449E-AD67-7057FDA6C71D}</Project>
+      <Name>Utilities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Configuration\Billing.xml" />
+    <Content Include="bin\Debug\Configuration\CosemEnumeratedUnits.xml" />
+    <Content Include="bin\Debug\Configuration\DLMSInterfaceClass.xml" />
+    <Content Include="bin\Debug\Configuration\Instantaneous_a.xml" />
+    <Content Include="bin\Debug\Configuration\Instantaneous_c.xml" />
+    <Content Include="DLMS PT.ico" />
+    <Content Include="Image\AllReadout.png" />
+    <Content Include="Image\Association.png" />
+    <Content Include="Image\BackgroundLogo.bmp" />
+    <Content Include="Image\BillingRead.png" />
+    <Content Include="Image\Closeico.png" />
+    <Content Include="Image\Config-Tools.png" />
+    <Content Include="Image\Config.png" />
+    <None Include="Resources\Logo.png" />
+    <None Include="Image\Disconnect2.png" />
+    <None Include="Image\Connect1.png" />
+    <Content Include="Image\fwOTA.png" />
+    <Content Include="Image\InstantData.png" />
+    <Content Include="Image\LP1.png" />
+    <Content Include="Image\Programming.png" />
+    <Content Include="Image\ReadyConnecr.png" />
+    <Content Include="Image\ReportsDetails.gif" />
+    <Content Include="Image\SmartM.png" />
+    <Content Include="Image\SMeter.png" />
+    <Content Include="Image\TamperRead.png" />
+    <Content Include="Image\WinCMRI.png" />
+    <None Include="Resources\Closeico.png" />
+    <None Include="Resources\DisconnectControl.png" />
+    <None Include="Resources\fwOTA.png" />
+    <None Include="Resources\Programming.png" />
+    <None Include="Resources\TamperRead.png" />
+    <None Include="bin\Debug\Meter.ico" />
+    <None Include="Settings1.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings1.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

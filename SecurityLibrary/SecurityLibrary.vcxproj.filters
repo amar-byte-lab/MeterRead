@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav</Extensions>
+    </Filter>
+    <Filter Include="SecurityUnwrap">
+      <UniqueIdentifier>{1a19059a-b63e-41f8-a1b3-d526b7771045}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="library\AES128.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="library\cipher.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="library\cipher_wrap.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="library\gcm.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="library\md5.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="securitylibrary.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="securitylibrarydll.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="library\sha1.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SecurityUnwrap\aes-internal-dec.c">
+      <Filter>SecurityUnwrap</Filter>
+    </ClCompile>
+    <ClCompile Include="SecurityUnwrap\aes-internal.c">
+      <Filter>SecurityUnwrap</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="library\AES128.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\cipher.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\cipher_internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\gcm.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\md5.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="securitylibrary.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="securitylibrarydll.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\sha1.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\tomcrypt_hash.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="library\tomcrypt_macros.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="SecurityUnwrap\aes.h">
+      <Filter>SecurityUnwrap</Filter>
+    </ClInclude>
+    <ClInclude Include="SecurityUnwrap\aes_i.h">
+      <Filter>SecurityUnwrap</Filter>
+    </ClInclude>
+    <ClInclude Include="SecurityUnwrap\aes_wrap.h">
+      <Filter>SecurityUnwrap</Filter>
+    </ClInclude>
+    <ClInclude Include="SecurityUnwrap\os.h">
+      <Filter>SecurityUnwrap</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+  </ItemGroup>
+</Project>

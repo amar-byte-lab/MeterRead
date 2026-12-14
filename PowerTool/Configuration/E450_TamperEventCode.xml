@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<TamperEventCode>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.00.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Voltage Related Event</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.01.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Current Related Event</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.02.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Power Failure Related Event</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.03.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Transaction Related Event</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.04.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Other Event</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.05.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Non-Rollover Related Event</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>1</CLASS>
+  <OBISCODE>00.00.60.0B.06.FF</OBISCODE>
+  <ATTRIBUTE>2</ATTRIBUTE>
+  <ParameterName>Connect-Disconnect Related Event</ParameterName>
+</DLMS>
+  <DLMS>
+    <CLASS>1</CLASS>
+    <OBISCODE>00.00.60.0B.80.FF</OBISCODE>
+    <ATTRIBUTE>2</ATTRIBUTE>
+    <ParameterName>Utility Specefic Related Event</ParameterName>
+  </DLMS>
+  <DLMS>
+    <CLASS>1</CLASS>
+    <OBISCODE>00.00.60.0B.81.FF</OBISCODE>
+    <ATTRIBUTE>2</ATTRIBUTE>
+    <ParameterName>Digital Input Related Event</ParameterName>
+  </DLMS>
+</TamperEventCode>

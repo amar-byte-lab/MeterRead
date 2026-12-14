@@ -1,0 +1,81 @@
+<?xml version="1.0" standalone="yes"?>
+<LoadSurveyScalar>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.31.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.29.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Block Energy - kWh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.29.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Block Energy - kvarh - lag</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.29.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Block Energy - kvarh - lead</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.29.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Block Energy - kVAh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.14.27.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.1.152.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName />
+  </DLMS>
+</LoadSurveyScalar>

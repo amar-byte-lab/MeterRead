@@ -1,0 +1,45 @@
+<?xml version="1.0" standalone="yes"?>
+<NamePlate>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.1.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Meter Serial number</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.1.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Manufacturer Name</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.0.2.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Firmware Version for meter</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.94.91.9.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Meter Type (1Phase/3P-3W/3P-4W)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.94.91.11.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Category</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.94.91.12.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current rating</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.1.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Meter Year of Manufacture</ParameterName>
+  </DLMS>
+</NamePlate>

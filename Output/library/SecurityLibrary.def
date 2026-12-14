@@ -1,0 +1,8 @@
+LIBRARY   SecurityLibrary  
+EXPORTS  
+  securityLibEncrypt   @1  
+   securityLibDecrypt   @2  
+   securityStepwiseEncDec   @3  
+   securityLibHash  @4  
+   securityAESUnwrap @5
+   

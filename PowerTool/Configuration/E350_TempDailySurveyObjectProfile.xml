@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?>
+<DailySurveyScalar>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kWh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kVAh</ParameterName>
+  </DLMS>
+</DailySurveyScalar>

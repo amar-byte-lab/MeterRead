@@ -1,0 +1,51 @@
+<?xml version="1.0" standalone="yes"?>
+<LoadSurveyScalar>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.12.5.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Average Voltage</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.29.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Block Energy - kWh</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.29.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Block Energy - kVAh</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kVAh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.11.5.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Average Current</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.130.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Tamper status flag</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+</LoadSurveyScalar>

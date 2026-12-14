@@ -1,0 +1,135 @@
+<?xml version="1.0" standalone="yes"?>
+<Phasor>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.31.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.33.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - R phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.53.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - Y phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.73.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - B phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Signed PF</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.14.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Frequency</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Apparent Power</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Signed Active Power (+ Forward; - Reverse)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.3.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Signed Reactive Power - kvar (+ Lag; - Lead)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.21.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>R Phase KW</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.41.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Y Phase KW</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.61.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>B Phase KW</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.81.7.10.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Angle Between Y- R Phase voltage</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.81.7.20.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Angle Between B- R Phase voltage</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.81.7.128.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Angle Between Two Phase voltage</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.128.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Phase Sequence</ParameterName>
+  </DLMS>
+</Phasor>

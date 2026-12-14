@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TamperThreshold>
+  
+	<MissingPotential>
+		<Occurence>
+			<Param key ="1" name ="txtMPOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="2" name ="txtMPOParam1" caption ="V &lt;">
+				<minValue>0</minValue>
+				<maxValue>70</maxValue>
+			</Param>
+      <Param key ="3" name ="txtMPOParam2" caption ="V &lt;">
+        <minValue>0</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+		</Occurence>
+		
+		<Restoration>
+			<Param key ="4" name ="txtMPRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+
+			<Param key ="5" name ="txtMPRParam1" caption ="V &gt;">
+				<minValue>30</minValue>
+				<maxValue>80</maxValue>
+			</Param>
+      <Param key ="6" name ="txtMPRParam2" caption ="V &gt;">
+        <minValue>0</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+		</Restoration>
+	</MissingPotential>
+
+  <VoltageUnbalance>
+    <Occurence>
+      <Param key ="7" name ="txtVUOPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="8" name ="txtVUOParam1" caption ="Vmax - Vmin &gt;">
+        <minValue>10</minValue>
+        <maxValue>50</maxValue>
+      </Param>
+      <Param key ="9" name ="txtVUOParam2" caption ="All Voltages &gt;">
+        <minValue>0</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+      <Param key ="10" name ="txtVUOParam3" caption ="All Voltages &gt;">
+        <minValue>0</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+    </Occurence>
+
+    <Restoration>
+      <Param key ="11" name ="txtVURPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="12" name ="txtVURParam1" caption ="Vmax - Vmin &lt;">
+        <minValue>10</minValue>
+        <maxValue>50</maxValue>
+      </Param>
+      <Param key ="13" name ="txtVURParam2" caption ="All Voltages &gt;">
+        <minValue>0</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+      <Param key ="14" name ="txtVURParam3" caption ="All Voltages &gt;">
+        <minValue>0</minValue>
+        <maxValue>1000</maxValue>
+      </Param>
+    </Restoration>
+  </VoltageUnbalance>
+  
+	<OverVoltage>
+		<Occurence>
+			<Param key ="15" name ="txtOVOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="16" name ="txtOVOParam1" caption ="Vx &gt;">
+				<minValue>101</minValue>
+				<maxValue>130</maxValue>
+			</Param>
+		</Occurence>
+		
+		<Restoration>
+			<Param key ="17" name ="txtOVRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+
+			<Param key ="18" name ="txtOVRParam1" caption ="Vx &lt;">
+				<minValue>101</minValue>
+				<maxValue>120</maxValue>
+			</Param>
+		</Restoration>
+	</OverVoltage>
+	
+	<LowVoltage>
+		<Occurence>
+			<Param key ="19" name ="txtLVOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="20" name ="txtLVOParam1" caption ="Vx &lt;">
+				<minValue>40</minValue>
+				<maxValue>99</maxValue>
+			</Param>
+		</Occurence>
+		
+		<Restoration>
+			<Param key ="21" name ="txtLVRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+
+			<Param key ="22" name ="txtLVRParam1" caption ="Vx &gt;">
+				<minValue>40</minValue>
+				<maxValue>101</maxValue>
+			</Param>
+		</Restoration>
+	</LowVoltage>
+		
+	<CTReverse>
+		<Occurence>
+			<Param key ="23" name ="txtCTROPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="24" name ="txtCTROParam1" caption ="Ix &gt;">
+				<minValue>2</minValue>
+				<maxValue>20</maxValue>
+			</Param>
+			<Param key ="25" name ="txtCTROParam2" caption ="PFx &gt;">
+				<minValue>0.0</minValue>        <!--lower range check changed from 0.1 to 0.0 for 3PSM falcon rating variants-->
+				<maxValue>0.8</maxValue>
+			</Param>
+			
+		</Occurence>
+		
+		<Restoration>
+			<Param key ="26" name ="txtCTRRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="27" name ="txtCTRRParam1" caption ="Ix &gt;">
+				<minValue>2</minValue>
+				<maxValue>20</maxValue>
+			</Param>
+			<Param key ="28" name ="txtCTRRParam2" caption ="PFx &gt;">
+				<minValue>0.0</minValue>        <!--lower range check changed from 0.1 to 0.0 for 3PSM falcon rating variants-->
+				<maxValue>0.8</maxValue>
+			</Param>
+		</Restoration>
+	</CTReverse>
+	
+	<CTOpen>
+		<Occurence>
+			<Param key ="29" name ="txtCTOOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="30" name ="txtCTOOParam1" caption ="Ix &lt;">
+				<minValue>0</minValue>
+				<maxValue>20</maxValue>
+			</Param>
+			<Param key ="31" name ="txtCTOOParam2" caption ="Ibypass &gt;">
+				<minValue>0</minValue>
+				<maxValue>30</maxValue>
+			</Param>
+		</Occurence>
+		
+		<Restoration>
+			<Param key ="32" name ="txtCTORPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="33" name ="txtCTORParam1" caption ="Ix &gt;">
+				<minValue>0</minValue>
+				<maxValue>20</maxValue>
+			</Param>
+			<Param key ="34" name ="txtCTORParam2" caption ="Ibypass &lt;">
+				<minValue>0</minValue>
+				<maxValue>30</maxValue>
+			</Param>
+		</Restoration>
+	</CTOpen>
+
+  <CTBypass>
+    <Occurence>
+      <Param key ="35" name ="txtCTBOPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="36" name ="txtCTBOParam1" caption ="Ibypass &gt;">
+        <minValue>0</minValue>
+        <maxValue>30</maxValue>
+      </Param>
+      <Param key ="37" name ="txtCTBOParam2" caption ="Imin &gt;">
+        <minValue>0</minValue>
+        <maxValue>50</maxValue>
+      </Param>
+    </Occurence>
+
+    <Restoration>
+      <Param key ="38" name ="txtCTBRPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="39" name ="txtCTBRParam1" caption ="Ibypass &lt;">
+        <minValue>0</minValue>
+        <maxValue>30</maxValue>
+      </Param>
+      <Param key ="40" name ="txtCTBRParam2" caption ="Imin &gt;">
+        <minValue>0</minValue>
+        <maxValue>50</maxValue>
+      </Param>
+    </Restoration>
+  </CTBypass>
+
+  <OverCurrent>
+    <Occurence>
+      <Param key ="41" name ="txtOCOPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="42" name ="txtOCOParam1" caption ="Vx &gt;">
+        <minValue>100</minValue>
+        <maxValue>200</maxValue>
+      </Param>
+    </Occurence>
+
+    <Restoration>
+      <Param key ="43" name ="txtOCRPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+
+      <Param key ="44" name ="txtOCRParam1" caption ="Vx &lt;">
+        <minValue>100</minValue>
+        <maxValue>200</maxValue>
+      </Param>
+    </Restoration>
+  </OverCurrent>
+  
+	<CurrentUnbalance>
+		<Occurence>
+			<Param key ="45" name ="txtCUOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="46" name ="txtCUOParam1" caption ="Imax - Imin &gt;">
+				<minValue>5</minValue>
+				<maxValue>50</maxValue>
+			</Param>
+			<Param key ="47" name ="txtCUOParam2" caption ="Ix &gt;">
+				<minValue>5</minValue>
+				<maxValue>30</maxValue>
+			</Param>
+		</Occurence>
+		
+		<Restoration>
+			<Param key ="48" name ="txtCURPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="49" name ="txtCURParam1" caption ="Imax - Imin &lt;">
+				<minValue>5</minValue>
+				<maxValue>50</maxValue>
+			</Param>
+			<Param key ="50" name ="txtCURParam2" caption ="Ix &gt;">
+				<minValue>5</minValue>
+				<maxValue>30</maxValue>
+			</Param>
+		</Restoration>
+	</CurrentUnbalance>
+		
+	<PowerFailure>
+		<Occurence>
+			<Param key ="51" name ="txtPFOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>59</maxValue>
+			</Param>
+		</Occurence>
+		<Restoration>
+			<Param key ="52" name ="txtPFRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>59</maxValue>
+			</Param>
+		</Restoration>
+	</PowerFailure>
+	
+	<MagneticInfluence>
+		<Occurence>
+			<Param key ="53" name ="txtMIOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+		</Occurence>
+		<Restoration>
+			<Param key ="54" name ="txtMIRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+		</Restoration>
+	</MagneticInfluence>
+	
+	<NeutralDisturbance>
+		<Occurence>
+			<Param key ="55" name ="txtNDOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+		</Occurence>
+		<Restoration>
+			<Param key ="56" name ="txtNDRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+		</Restoration>
+	</NeutralDisturbance>
+	
+	<VeryLowPF>
+		<Occurence>
+			<Param key ="57" name ="txtVLPFOPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="58" name ="txtVLPFOParam1" caption ="PF &lt;">
+				<minValue>0</minValue>
+				<maxValue>0.8</maxValue>
+			</Param>
+      <Param key ="59" name ="txtVLPFOParam2" caption ="PF &lt;">
+        <minValue>0</minValue>
+        <maxValue>70</maxValue>
+      </Param>
+      <Param key ="60" name ="txtVLPFOParam3" caption ="PF &lt;">
+        <minValue>1</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+			
+		</Occurence>
+		<Restoration>
+			<Param key ="61" name ="txtVLPFRPersistence" caption ="Persistence Time">
+				<minValue>1</minValue>
+				<maxValue>3600</maxValue>
+			</Param>
+			<Param key ="62" name ="txtVLPFRParam1" caption ="PF &gt;">
+				<minValue>0</minValue>
+				<maxValue>0.8</maxValue>
+			</Param>
+      <Param key ="63" name ="txtVLPFRParam2" caption ="PF &gt;">
+        <minValue>0</minValue>
+        <maxValue>70</maxValue>
+      </Param>
+      <Param key ="64" name ="txtVLPFRParam3" caption ="PF &gt;">
+        <minValue>1</minValue>
+        <maxValue>100</maxValue>
+      </Param>
+		</Restoration>
+	</VeryLowPF>
+	
+	<Overvoltage>
+    <Occurence>
+      <Param key ="65" name ="txtoloccptime" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+     </Occurence>
+
+    <Restoration>
+      <Param key ="66" name ="txtolresptime" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+    </Restoration>
+  </Overvoltage>
+   
+  <HighNeutralCurrent>
+    <Occurence>
+      <Param key ="67" name ="txtHNeutralCurrentPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="68" name ="txtHNCOparam" caption ="Vx &gt;">
+        <minValue>5</minValue>
+        <maxValue>150</maxValue>
+      </Param>
+    </Occurence>
+
+    <Restoration>
+      <Param key ="69" name ="txtHNeutralCurrentRestorationPersistence" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+
+      <Param key ="70" name ="txtHNCRparam" caption ="Vx &lt;">
+        <minValue>5</minValue>
+        <maxValue>150</maxValue>
+      </Param>
+    </Restoration>
+  </HighNeutralCurrent>
+  
+  <TempratureRise>
+    <Occurence>
+      <Param key ="71" name ="txtTempROCCPersistance" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+      <Param key ="72" name ="txtTempROccParam1" caption ="Vx &gt;">
+        <minValue>40</minValue>
+        <maxValue>70</maxValue>
+      </Param>
+    </Occurence>
+
+    <Restoration>
+      <Param key ="73" name ="txtTempRRestorePersistance" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+
+      <Param key ="74" name ="txtTempRRestoreParam1" caption ="Vx &lt;">
+        <minValue>40</minValue>
+        <maxValue>70</maxValue>
+      </Param>
+    </Restoration>
+  </TempratureRise>
+
+  <InvalidPhaseAssociation>
+    <Occurence>
+      <Param key ="75" name ="txtInvalidPhaseAssociationOCC" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+    </Occurence>
+
+    <Restoration>
+      <Param key ="76" name ="txtInvalidPhaseAssociationRES" caption ="Persistence Time">
+        <minValue>1</minValue>
+        <maxValue>3600</maxValue>
+      </Param>
+    </Restoration>
+  </InvalidPhaseAssociation>
+	
+</TamperThreshold>

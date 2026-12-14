@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{22F54CCC-4FED-41C7-ADE6-DB36217AD4D9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>APP_3Phase_NonSmartMeter</RootNamespace>
+    <AssemblyName>E250_Sapphire</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>%24/LG/AMP/India/1P &amp; 3P Common Tools/DLMS Power Tool/DEV/PowerTool2019/MAIN/SRC/APP_3PNonSM</SccProjectName>
+    <SccLocalPath>.</SccLocalPath>
+    <SccAuxPath>https://global.tfs.landisgyr.net/tfs/defaultcollection</SccAuxPath>
+    <SccProvider>{4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}</SccProvider>
+    <StartupObject>
+    </StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <CodeAnalysisUseTypeNameInSuppression>true</CodeAnalysisUseTypeNameInSuppression>
+    <CodeAnalysisModuleSuppressionsFile>GlobalSuppressions.cs</CodeAnalysisModuleSuppressionsFile>
+    <ErrorReport>prompt</ErrorReport>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClsFactoryConfigurabelity.cs" />
+    <Compile Include="FormProgramming\frmBootLoaded.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmBootLoaded.designer.cs">
+      <DependentUpon>frmBootLoaded.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmConfiguration3PNonSmart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmConfiguration3PNonSmart.designer.cs">
+      <DependentUpon>frmConfiguration3PNonSmart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMeterCalibration3PDLMS.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMeterCalibration3PDLMS.designer.cs">
+      <DependentUpon>FrmMeterCalibration3PDLMS.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMeterCalibration_SapphireS2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMeterCalibration_SapphireS2.Designer.cs">
+      <DependentUpon>FrmMeterCalibration_SapphireS2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMiscProgrammability.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\FrmMiscProgrammability.designer.cs">
+      <DependentUpon>FrmMiscProgrammability.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormProgramming\frmTOUConfiguration3PNonSmart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgramming\frmTOUConfiguration3PNonSmart.Designer.cs">
+      <DependentUpon>frmTOUConfiguration3PNonSmart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IrDA\frmIrDAReadouts.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IrDA\frmIrDAReadouts.Designer.cs">
+      <DependentUpon>frmIrDAReadouts.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FormProgramming\frmBootLoaded.resx">
+      <DependentUpon>frmBootLoaded.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmConfiguration3PNonSmart.resx">
+      <DependentUpon>frmConfiguration3PNonSmart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\FrmMeterCalibration3PDLMS.resx">
+      <DependentUpon>FrmMeterCalibration3PDLMS.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\FrmMeterCalibration_SapphireS2.resx">
+      <DependentUpon>FrmMeterCalibration_SapphireS2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\FrmMiscProgrammability.resx">
+      <DependentUpon>FrmMiscProgrammability.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgramming\frmTOUConfiguration3PNonSmart.resx">
+      <DependentUpon>frmTOUConfiguration3PNonSmart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IrDA\frmIrDAReadouts.resx">
+      <DependentUpon>frmIrDAReadouts.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ApplicationInterface\ApplicationInterface.csproj">
+      <Project>{39A51A7D-3B0D-432B-8F3C-3336AAD9DE2A}</Project>
+      <Name>ApplicationInterface</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\APP_1PSM\APP_1PhaseSmartMeter.csproj">
+      <Project>{F96F7B77-5A0F-42E6-9800-09F60D7C1461}</Project>
+      <Name>APP_1PhaseSmartMeter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DLMSLIB\DLMSLIB.csproj">
+      <Project>{8C3587A9-7A26-43B8-9D12-3F5934740528}</Project>
+      <Name>DLMSLIB</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SerialCommunication\SerialCommunication.csproj">
+      <Project>{D8A3C316-50FF-4960-A9A4-3B5AF82DC024}</Project>
+      <Name>SerialCommunication</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SystemSecurityLibrary\SystemSecurityLibrary.csproj">
+      <Project>{b66a59f1-70b1-4546-9064-198c5672beee}</Project>
+      <Name>SystemSecurityLibrary</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Utilities\Utilities.csproj">
+      <Project>{1C998CF6-4BD7-449E-AD67-7057FDA6C71D}</Project>
+      <Name>Utilities</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cancel_View.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tick_View.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

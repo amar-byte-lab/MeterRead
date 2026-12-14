@@ -1,0 +1,135 @@
+<?xml version="1.0"?>
+<ProfileGeneric>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.62.01.00.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Billing Profile-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.62.01.00.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Billing Profile-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.00.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Voltage Related Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.00.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Voltage Related Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.01.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Current Related Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.01.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Current Related Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.02.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Power Failure Related Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.02.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Power Failure Related Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.03.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Transaction Related Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.03.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Transaction Related Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.04.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Other Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.04.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Other Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.05.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Non-Rollover Related Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.05.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Non-Rollover Related Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.06.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Connect-Disconnect Related Event-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>00.00.63.62.06.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Connect-Disconnect Related Event-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.63.01.00.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Load Profile-Entries In Use</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.63.01.00.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Load Profile-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.63.01.00.FF</OBISCODE>
+  <ATTRIBUTE>4</ATTRIBUTE>
+  <ParameterName>Load Profile-Capture Period</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.63.02.00.FF</OBISCODE>
+  <ATTRIBUTE>7</ATTRIBUTE>
+  <ParameterName>Daily Profile-Profile Entries</ParameterName>
+</DLMS>
+<DLMS>
+  <CLASS>7</CLASS>
+  <OBISCODE>01.00.63.02.00.FF</OBISCODE>
+  <ATTRIBUTE>8</ATTRIBUTE>
+  <ParameterName>Daily Profile-Profile Entries</ParameterName>
+</DLMS>
+  <DLMS>
+    <CLASS>7</CLASS>
+    <OBISCODE>01.00.63.02.00.FF</OBISCODE>
+    <ATTRIBUTE>4</ATTRIBUTE>
+    <ParameterName>Daily Profile-Capture Period</ParameterName>
+  </DLMS>
+</ProfileGeneric>

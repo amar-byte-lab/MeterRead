@@ -1,0 +1,115 @@
+<?xml version="1.0" standalone="yes"?>
+<TamperScalar>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.11.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Event Code</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.31.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.33.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Power Factor - R phase</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.53.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Power Factor - Y phase</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.73.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Power Factor - B phase</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kWh</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Three Phase Power Factor - PF</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kVAh</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kVAh</Unit>
+  </DLMS>
+</TamperScalar>

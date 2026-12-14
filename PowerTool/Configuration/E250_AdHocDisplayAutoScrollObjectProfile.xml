@@ -1,0 +1,141 @@
+<?xml version="1.0" standalone="yes"?>
+<AutoScrollDisplayDdHoc>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.1.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Meter Serial Number</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.31.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.33.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - R phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.53.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - Y phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.73.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - B phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Three Phase Power Factor - PF</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Apparent Power – KVA</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Signed Active Power – kW (+ Forward; - Reverse)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.3.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Signed Reactive Power – kvar (+ Lag; - Lead)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh (Import)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAh(Import)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.2.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh (Export)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.10.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAh(Export)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Maximum Demand – kW  (Import)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Maximum Demand – kVA (Import)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.2.6.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Maximum Demand – kW  (Export)</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.10.6.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Maximum Demand – kVA (Export)</ParameterName>
+  </DLMS>
+</AutoScrollDisplayDdHoc>

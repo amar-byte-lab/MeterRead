@@ -1,0 +1,129 @@
+<?xml version="1.0" standalone="yes"?>
+<LoadSwitchScalar>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.11.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Control events for connect/disconnect</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.50.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Reason for Switch operation</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kWh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kVAh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ8</ParameterName>
+  </DLMS>
+</LoadSwitchScalar>

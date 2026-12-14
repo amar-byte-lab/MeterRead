@@ -1,0 +1,259 @@
+<?xml version="1.0" standalone="yes"?>
+<InstantScalar>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.12.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Phase Voltage</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.11.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Phase Current</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.91.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Neutral Current</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Three Phase Power Factor - PF</ParameterName>
+    <Scale>-2</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.14.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Frequency</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>Hz</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Neutral Power</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kVA</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Phase Power</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kW</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kWh</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kVAh</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kVAh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>MD – kW</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kW</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>MD – kVA</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kVA</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.94.91.8.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative power-failure duration</ParameterName>
+    <Scale>0</Scale>
+    <Unit>min</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.94.91.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Tamper count</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.0.1.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>MD Reset Count</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative programming count</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Number of power failures</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.94.91.20.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Average PF present month in insatantaneous</ParameterName>
+    <Scale>-2</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.3.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Signed Reactive Power - kvar (+ Lag; - Lead)</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kvar</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kvarh - Lag</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kvarh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kvarh - Lead</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kvarh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.0.1.2.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Billing Date</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.142.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 1(Voltage related events</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.143.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 2(Current related events)</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.144.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 3(Power Failure related events)</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.145.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 4(Transaction related events)</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.146.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 5(Other events)</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.147.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 6(Non Roll-over related events)</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.148.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cum. Event Counter for Comp 7(Control for Connect/Disconnect related events)</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.96.2.149.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Present Month Consumption</ParameterName>
+    <Scale>-1</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.150.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Active Tarrif INR</ParameterName>
+    <Scale>-2</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.2.151.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>OTA f/w upgrade counter for meter</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+</InstantScalar>

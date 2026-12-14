@@ -1,0 +1,52 @@
+<?xml version="1.0" standalone="yes"?>
+<InstantScalar>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.33.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - R phase</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.53.7.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Power Factor - Y phase</ParameterName>
+  </DLMS>
+  
+</InstantScalar>

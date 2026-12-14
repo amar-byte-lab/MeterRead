@@ -1,0 +1,715 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DLMS>
+  <LTCT_3Phase>
+    <Class ID="1" Name="Data" AttributeCount="2"> 
+        <Attribute ID="1" Description="Logical Name" />
+        <Attribute ID="2" Description="Value" />
+        <OBIS ParamCode="00.00.60.01.00.FF" ParamName="Meter Serial number" />
+        <OBIS ParamCode="00.00.60.01.01.FF" ParamName="Manufacturer Name" />
+        <OBIS ParamCode="01.00.00.02.00.FF" ParamName="Firmware Version for meter" />
+        <OBIS ParamCode="00.00.5E.5B.09.FF" ParamName="Meter Type (1Phase/3P-3W/3P-4W)" />
+        <OBIS ParamCode="00.00.60.07.00.FF" ParamName="Number of power failures" />
+        <OBIS ParamCode="01.00.00.04.02.FF" ParamName="Internal CT Ratio" />
+		    <OBIS ParamCode="01.00.00.04.03.FF" ParamName="Internal PT Ratio" />
+        <OBIS ParamCode="00.00.60.01.04.FF" ParamName="Meter Year of Manufacture" />
+        <OBIS ParamCode="00.00.60.80.11.FF" ParamName="Meter Month of Manufacture" />
+        <OBIS ParamCode="01.00.60.80.0F.FF" ParamName="Meter Accuracy Class" />
+        <OBIS ParamCode="00.00.5E.5B.00.FF" ParamName="Cumulative Tamper count" />
+        <OBIS ParamCode="00.00.5E.5B.00.FF" ParamName="Cumulative Tamper count" />
+        <OBIS ParamCode="00.00.60.02.BE.FF" ParamName="Billing Tamper count" /> <!--Added for Sapphire-->
+        <OBIS ParamCode="00.00.00.01.00.FF" ParamName="MD Reset Count" />
+        <OBIS ParamCode="00.00.60.02.00.FF" ParamName="Cumulative programming count" />
+        <OBIS ParamCode="01.00.00.01.02.FF" ParamName="Billing date" />
+        <OBIS ParamCode="00.00.60.0B.00.FF" ParamName="Event Code"/>
+        <OBIS ParamCode="00.00.60.0B.01.FF" ParamName="Current related events"/>
+        <OBIS ParamCode="00.00.60.0B.02.FF" ParamName="Power failure related events"/>
+        <OBIS ParamCode="00.00.60.0B.03.FF" ParamName="Transaction related events"/>
+        <OBIS ParamCode="00.00.60.0B.04.FF" ParamName="Other events"/>
+        <OBIS ParamCode="00.00.60.0B.05.FF" ParamName="Non-rollover events"/>
+        <OBIS ParamCode="00.00.60.0B.06.FF" ParamName="Control events for connect/disconnect"/>
+        <OBIS ParamCode="00.00.00.01.00.FF" ParamName="Billing period counter"/>
+        <OBIS ParamCode="00.00.00.01.01.FF" ParamName="Available billing periods"/>
+        <OBIS ParamCode="00.00.60.0B.00.FF" ParamName="Event Code" />
+        <OBIS ParamCode="00.00.60.01.86.FF" ParamName="Push Button Display Parameters" />
+        <OBIS ParamCode="00.00.60.01.87.FF" ParamName="Scroll Button Display Parameters" />
+        <OBIS ParamCode="00.00.60.01.88.FF" ParamName="High Resolution Display Parameters" />
+        <OBIS ParamCode="00.00.60.01.89.FF" ParamName="MD Lock Out" />
+        <OBIS ParamCode="00.00.60.01.8A.FF" ParamName="LCD backlight" />
+        <OBIS ParamCode="00.00.60.01.8B.FF" ParamName="PCBA ID" />
+        <OBIS ParamCode="00.00.2A.00.00.FF" ParamName="Logical Device Name" />
+        <OBIS ParamCode="01.00.00.08.00.FF" ParamName="Demand Integration Period" />
+        <OBIS ParamCode="01.00.00.08.04.FF" ParamName="Load Survey capture Period" />
+        <OBIS ParamCode="00.00.60.01.80.FF" ParamName="Display Parameter Time out" />
+        <OBIS ParamCode="00.00.60.01.81.FF" ParamName="Tamper Threshold" />	
+        <OBIS ParamCode="00.00.60.01.82.FF" ParamName="Number of events in compartments" />
+        <OBIS ParamCode="00.00.60.01.83.FF" ParamName="Tamper persistence time" />
+        <OBIS ParamCode="00.00.60.01.84.FF" ParamName="Resolution" />
+        <OBIS ParamCode="00.00.60.01.85.FF" ParamName="Load Survey capture parameter" />
+        <OBIS ParamCode="00.00.60.01.8E.FF" ParamName="Factory Password" />
+        <OBIS ParamCode="00.00.60.01.8F.FF" ParamName="KVAh Selection" />
+        <OBIS ParamCode="00.00.60.01.90.FF" ParamName="Manufacture Code for PMP Use" />
+        <OBIS ParamCode="01.00.60.00.A1.FF" ParamName="Power OFF Time - R Phase (hh:mm)" />
+        <OBIS ParamCode="01.00.60.00.A2.FF" ParamName="Power OFF Time - Y Phase (hh:mm)" />
+        <OBIS ParamCode="01.00.60.00.A3.FF" ParamName="Power OFF Time - B Phase (hh:mm)" />
+        <OBIS ParamCode="00.00.60.07.95.FF" ParamName="Tamper Status Flag" />
+        <OBIS ParamCode="00.00.5E.5B.0A.FF" ParamName="Name Plate Profile Generic" />
+        <OBIS ParamCode="00.00.5E.5B.0B.FF" ParamName="Category" />
+        <OBIS ParamCode="00.00.5E.5B.0C.FF" ParamName="Current rating" />
+        <OBIS ParamCode="00.00.5E.5B.0D.FF" ParamName="Total Power On Time for Billing Month" />
+        <OBIS ParamCode="00.00.5E.5B.0E.FF" ParamName="Other Events ( Compartment 5) Counts" />
+        <OBIS ParamCode="00.00.5E.5B.0F.FF" ParamName="Non Roll over ( Compartment 6) Counts" />
+        <OBIS ParamCode="00.00.5E.5B.10.FF" ParamName="Control Events For Connect/Disconnect (Compartment 7)Counts" />
+        <OBIS ParamCode="00.00.5E.5B.11.FF" ParamName="Earth Load (Compartment 8) Counts" />
+        <OBIS ParamCode="00.00.5E.5B.12.FF" ParamName="Single Wire Tamper (Compartment 9)Counts" />
+        <OBIS ParamCode="00.00.5E.5B.13.FF" ParamName="ACTIVE INST POWER TARIFF IN INR based on present tarrif And Load" />
+        <OBIS ParamCode="00.00.5E.5B.14.FF" ParamName="Over The Air f/w Upgrade Counter For Meter" />
+        <OBIS ParamCode="00.00.5E.5B.15.FF" ParamName="Over The Air f/w Upgrade Counter For Comms Module" />
+        <OBIS ParamCode="00.00.60.02.8E.FF" ParamName="Cum. Event Counter for Comp 1(Voltage related events" />
+        <OBIS ParamCode="00.00.60.02.8F.FF" ParamName="Cum. Event Counter for Comp 2(Current related events)" />
+        <OBIS ParamCode="00.00.60.02.90.FF" ParamName="Cum. Event Counter for Comp 3(Power Failure related events)" />
+        <OBIS ParamCode="00.00.60.02.91.FF" ParamName="Cum. Event Counter for Comp 4(Transaction related events)" />
+        <OBIS ParamCode="00.00.60.02.92.FF" ParamName="Cum. Event Counter for Comp 5(Other events)" />
+        <OBIS ParamCode="00.00.60.02.93.FF" ParamName="Cum. Event Counter for Comp 6(Non Roll-over related events)" />
+        <OBIS ParamCode="00.00.60.02.94.FF" ParamName="Cum. Event Counter for Comp 7(Control for Connect/Disconnect related events)" />
+        <OBIS ParamCode="00.00.60.02.9A.FF" ParamName="Cum. Event Counter for Comp 8(Firmware upgrade)" />       
+        <!--<OBIS ParamCode="00.00.60.02.96.FF" ParamName="A/C Magnet Count" />-->
+        <OBIS ParamCode="00.00.60.02.97.FF" ParamName="OTA f/w Upgrade Counter For Meter" />
+        <!--<OBIS ParamCode="00.00.60.02.97.FF" ParamName="D/C Magnet Count" />-->
+        <OBIS ParamCode="00.00.60.02.98.FF" ParamName="OTA f/w Upgrade Counter For Comms Card" /> 
+        <OBIS ParamCode="00.00.60.01.98.FF" ParamName="Tamper Status Flag" />
+        <OBIS ParamCode="01.00.00.02.01.98" ParamName="Old F/w Version" />
+        <OBIS ParamCode="00.00.60.01.C2.FF" ParamName="Phase Sequence" />
+      <OBIS ParamCode="01.00.60.07.1E.FF" ParamName="Phase Sequence" /> <!--CSPDCL Specefic Shappire as given by Customer-->
+      
+      <OBIS ParamCode="00.00.60.02.A2.FF" ParamName="R_Phase_Missing_Potential_Count" />
+      <OBIS ParamCode="00.00.60.02.A3.FF" ParamName="Y_Phase_Missing_Potential_Count" />
+      <OBIS ParamCode="00.00.60.02.A4.FF" ParamName="B_Phase_Missing_Potential_Count" />
+      <OBIS ParamCode="00.00.60.02.A5.FF" ParamName="Over_Voltage_Count" />
+      <OBIS ParamCode="00.00.60.02.A6.FF" ParamName="Low_Voltage_Count" />
+      <OBIS ParamCode="00.00.60.02.A7.FF" ParamName="Voltage_Unbalance_Count" />
+      <OBIS ParamCode="00.00.60.02.A8.FF" ParamName="R_Phase_CT_Reversal_Count" />
+      <OBIS ParamCode="00.00.60.02.A9.FF" ParamName="Y_Phase_CT_Reversal_Count" />
+      <OBIS ParamCode="00.00.60.02.AA.FF" ParamName="B_Phase_CT_Reversal_Count" />
+      <OBIS ParamCode="00.00.60.02.AB.FF" ParamName="R_Phase_CT_Open_Count" />
+      <OBIS ParamCode="00.00.60.02.AC.FF" ParamName="Y_Phase_CT_Open_Count" />
+      <OBIS ParamCode="00.00.60.02.AD.FF" ParamName="B_Phase_CT_Open_Count" />
+      <OBIS ParamCode="00.00.60.02.AE.FF" ParamName="Current_Unbalance_Count" />
+      <OBIS ParamCode="00.00.60.02.AF.FF" ParamName="CT_Bypass_Count" />
+      <OBIS ParamCode="00.00.60.02.B0.FF" ParamName="Over_Current_Count" />
+      <OBIS ParamCode="00.00.60.02.B1.FF" ParamName="Magnet_Tamper_Count" />
+      <OBIS ParamCode="00.00.60.02.B2.FF" ParamName="Neutral_Disturbance_Count" />
+      <OBIS ParamCode="00.00.60.02.B3.FF" ParamName="Very_Low_PF_Count" />
+      <OBIS ParamCode="00.00.60.02.B4.FF" ParamName="Power_OFF_Tamper_Count" />
+      <OBIS ParamCode="00.00.60.02.C0.FF" ParamName="Invalid Voltage Tamper_Count" />
+      <OBIS ParamCode="00.00.60.02.C1.FF" ParamName="Invalid Phase Association Tamper_Count" />
+      <OBIS ParamCode="00.00.60.02.C2.FF" ParamName="Over Load Tamper_Count" />
+      <OBIS ParamCode="00.00.60.02.C3.FF" ParamName="Two PN Tamper _Count" />
+      <OBIS ParamCode="00.00.60.01.A5.FF" ParamName="MD_Reset_type	Billing" />
+      <OBIS ParamCode="00.00.60.02.B5.FF" ParamName="Front Cover Tamper Count" />
+      <OBIS ParamCode="00.00.60.02.C4.FF" ParamName="ABC Billing Code" />
+      <OBIS ParamCode="00.00.60.01.DC.FF" ParamName="Meter Constant" />
+                          <!--<//Smart meter />-->
+      <OBIS ParamCode="01.00.60.32.02.FF" ParamName="Billing Reset Type" />
+      <OBIS ParamCode="00.00.60.0A.80.FF" ParamName="Tamper Flag" />
+      <OBIS ParamCode="00.00.60.32.01.FF" ParamName="Number of load switch(connect/disconnect)operations" />
+      <OBIS ParamCode="01.00.0C.24.00.FF" ParamName="Cumulative Over voltage Tamper counts" />
+      <OBIS ParamCode="01.00.0C.20.80.FF" ParamName="Cumulative Low voltage Tamper counts" />
+      <OBIS ParamCode="01.00.0B.80.80.FF" ParamName="Cumulative Current reverse Tamper counts" />
+      <OBIS ParamCode="01.00.0B.24.00.FF" ParamName="Cumulative Over current Tamper counts" />
+      <OBIS ParamCode="01.00.0B.80.83.FF" ParamName="Cumulative Earth Tamper counts" />
+      <OBIS ParamCode="00.00.60.32.00.FF" ParamName="Cumulative Magnet Tamper counts" />
+      <OBIS ParamCode="01.00.60.32.00.FF" ParamName="Cumulative ND Tamper counts" />
+      <OBIS ParamCode="01.00.60.32.01.FF" ParamName="Cumulative Single wire Tamper counts" />
+      <OBIS ParamCode="01.00.01.24.00.FF" ParamName="Cumulative Over load Tamper counts" />
+      <OBIS ParamCode="00.00.60.32.03.FF" ParamName=" Cumulative Comms removal Tamper counts" />
+      <OBIS ParamCode="00.00.60.14.00.FF" ParamName="Cumulative Case open Tamper counts" />
+      <OBIS ParamCode="00.00.60.32.02.FF" ParamName="Cumulative Temperature Rise counts" />
+      <OBIS ParamCode="00.00.60.01.02.FF" ParamName="Device ID" />
+      <OBIS ParamCode="01.00.63.80.81.FF" ParamName="Acuracy Profile" />
+      <OBIS ParamCode="01.00.5E.5B.81.FF" ParamName="Acuracy Scalar Profile" />
+      <OBIS ParamCode="00.00.60.32.06.FF" ParamName="Optical Port Lock/Unlock" />
+      <OBIS ParamCode="00.00.60.32.07.FF" ParamName="RJ Port Lock/Unlock" />
+      <OBIS ParamCode="00.00.60.0B.80.FF" ParamName="Utility Specific Event(stay put)" />
+      <OBIS ParamCode="00.00.60.0B.81.FF" ParamName="Event Code(Digital Input Event)" />
+      <OBIS ParamCode="00.00.60.32.04.FF" ParamName="Reason for Switch operation" />
+      <OBIS ParamCode="00.00.60.0C.80.FF" ParamName="Meter Reading Count(Local Port)" />
+	  <OBIS ParamCode="01.00.80.07.00.FF" ParamName="Phase Sequence" />
+               
+    </Class>   
+    <Class ID="3" Name="Register" AttributeCount="3">
+          <Attribute ID="1" Description="Logical Name" />
+          <Attribute ID="2" Description="Value" />
+          <Attribute ID="3" Description="Scaler Unit" />
+		      <OBIS ParamCode="00.00.60.09.81.FF" ParamName="Temperature" />
+          <OBIS ParamCode="01.00.1F.07.00.FF" ParamName="Current - IR"/>
+          <OBIS ParamCode="01.00.33.07.00.FF" ParamName="Current - IY"/>
+          <OBIS ParamCode="01.00.47.07.00.FF" ParamName="Current - IB"/>
+          <OBIS ParamCode="01.00.20.07.00.FF" ParamName="Voltage - VRN"/>
+          <OBIS ParamCode="01.00.34.07.00.FF" ParamName="Voltage - VYN"/>
+          <OBIS ParamCode="01.00.48.07.00.FF" ParamName="Voltage - VBN"/>
+          <OBIS ParamCode="01.00.1F.1B.00.FF" ParamName="Current - IR"/>
+          <OBIS ParamCode="01.00.33.1B.00.FF" ParamName="Current - IY"/>
+          <OBIS ParamCode="01.00.47.1B.00.FF" ParamName="Current - IB"/>
+          <OBIS ParamCode="01.00.20.1B.00.FF" ParamName="Voltage - VRN"/>
+          <OBIS ParamCode="01.00.34.1B.00.FF" ParamName="Voltage - VYN"/>
+          <OBIS ParamCode="01.00.48.1B.00.FF" ParamName="Voltage - VBN"/>
+          <OBIS ParamCode="00.00.5E.5B.0E.FF" ParamName="Cumulative power ON duration in minutes" />
+          <OBIS ParamCode="00.00.5E.5B.08.FF" ParamName="Cumulative power OFF duration in minutes" />
+          <OBIS ParamCode="00.00.60.80.10.FF" ParamName="Cumulative Tamper duration in minutes" />
+          <OBIS ParamCode="01.00.01.1D.00.FF" ParamName="Block Energy - kWh"/>
+          <OBIS ParamCode="01.00.05.1D.00.FF" ParamName="Block Energy - kvarh - lag"/>
+          <OBIS ParamCode="01.00.08.1D.00.FF" ParamName="Block Energy - kvarh - lead"/>
+          <OBIS ParamCode="01.00.09.1D.00.FF" ParamName="Block Energy - kVAh"/>
+          <OBIS ParamCode="01.00.21.07.00.FF" ParamName="Power Factor - R phase" />
+          <OBIS ParamCode="01.00.35.07.00.FF" ParamName="Power Factor - Y phase" />
+          <OBIS ParamCode="01.00.49.07.00.FF" ParamName="Power Factor - B phase" />
+          <!--<OBIS ParamCode="01.00.0D.07.00.FF" ParamName="Power Factor - PF" />--> 
+          <OBIS ParamCode="01.00.0D.07.00.FF" ParamName="Signed PF" />
+          <OBIS ParamCode="01.00.5E.5B.0E.FF" ParamName="Current" />
+          <OBIS ParamCode="01.00.0E.07.00.FF" ParamName="Frequency" />
+          <OBIS ParamCode="01.00.99.07.00.FF" ParamName="Apparent Power Phase" />
+		      <OBIS ParamCode="01.00.AD.07.00.FF" ParamName="Apparent Power Neutral" />
+		      <OBIS ParamCode="01.00.98.07.00.FF" ParamName="Signed Active Power (+ Forward; - Reverse) Phase" />
+		      <OBIS ParamCode="01.00.AC.07.00.FF" ParamName="Signed Active Power (+ Forward; - Reverse) Neutral" />
+          <OBIS ParamCode="01.00.09.07.00.FF" ParamName="Apparent Power" />
+          <!--<OBIS ParamCode="01.00.01.07.00.FF" ParamName="Phase Power" />-->
+          <OBIS ParamCode="01.00.01.07.00.FF" ParamName="Signed Active Power (+ Forward; - Reverse)" />
+          <OBIS ParamCode="01.00.03.07.00.FF" ParamName="Signed Reactive Power - kvar (+ Lag; - Lead)" />
+          <OBIS ParamCode="01.00.01.08.00.FF" ParamName="Cumulative Energy - kWh" />
+          <OBIS ParamCode="01.00.05.08.00.FF" ParamName="Cumulative Energy - kvarh - Lag" />
+          <OBIS ParamCode="01.00.08.08.00.FF" ParamName="Cumulative Energy - kvarh - Lead" />
+          <OBIS ParamCode="01.00.09.08.00.FF" ParamName="Cumulative Energy - kVAh" />
+          <OBIS ParamCode="01.00.0D.00.00.FF" ParamName="System Power Factor For Billing Period" />
+          <OBIS ParamCode="01.00.01.08.00.FF" ParamName="Cumulative Energy – kWh" />
+          <OBIS ParamCode="01.00.01.08.01.FF" ParamName="Cumulative Energy – kWh – TZ1" />
+          <OBIS ParamCode="01.00.01.08.02.FF" ParamName="Cumulative Energy – kWh – TZ2" />
+          <OBIS ParamCode="01.00.01.08.03.FF" ParamName="Cumulative Energy – kWh – TZ3" />
+          <OBIS ParamCode="01.00.01.08.04.FF" ParamName="Cumulative Energy – kWh – TZ4" />
+          <OBIS ParamCode="01.00.01.08.05.FF" ParamName="Cumulative Energy – kWh – TZ5" /> 
+          <OBIS ParamCode="01.00.01.08.06.FF" ParamName="Cumulative Energy – kWh – TZ6" />
+          <OBIS ParamCode="01.00.01.08.07.FF" ParamName="Cumulative Energy – kWh – TZ7" />
+          <OBIS ParamCode="01.00.01.08.08.FF" ParamName="Cumulative Energy – kWh – TZ8" />
+          <OBIS ParamCode="01.00.05.08.00.FF" ParamName="Cumulative Energy – kvarh – Lag" />
+          <OBIS ParamCode="01.00.08.08.00.FF" ParamName="Cumulative Energy – kvarh – Lead" />
+          <OBIS ParamCode="01.00.09.08.00.FF" ParamName="Cumulative Energy – kVAh" />
+          <OBIS ParamCode="01.00.09.08.01.FF" ParamName="Cumulative Energy – kVAH – TZ1" />
+          <OBIS ParamCode="01.00.09.08.02.FF" ParamName="Cumulative Energy – kVAH – TZ2" />
+          <OBIS ParamCode="01.00.09.08.03.FF" ParamName="Cumulative Energy – kVAH – TZ3" />
+          <OBIS ParamCode="01.00.09.08.04.FF" ParamName="Cumulative Energy – kVAH – TZ4" />
+          <OBIS ParamCode="01.00.09.08.05.FF" ParamName="Cumulative Energy – kVAH – TZ5" />
+          <OBIS ParamCode="01.00.09.08.06.FF" ParamName="Cumulative Energy – kVAH – TZ6" />
+          <OBIS ParamCode="01.00.09.08.07.FF" ParamName="Cumulative Energy – kVAH – TZ7" />
+          <OBIS ParamCode="01.00.09.08.08.FF" ParamName="Cumulative Energy – kVAH – TZ8" />
+          <OBIS ParamCode="01.00.05.08.00.FF" ParamName="Cumulative Energy – kVArh-Lag" />
+          <OBIS ParamCode="01.00.05.08.01.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ1" />
+          <OBIS ParamCode="01.00.05.08.02.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ2" />
+          <OBIS ParamCode="01.00.05.08.03.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ3" />
+          <OBIS ParamCode="01.00.05.08.04.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ4" />
+          <OBIS ParamCode="01.00.05.08.05.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ5" />
+          <OBIS ParamCode="01.00.05.08.06.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ6" />
+          <OBIS ParamCode="01.00.05.08.07.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ7" />
+          <OBIS ParamCode="01.00.05.08.08.FF" ParamName="Cumulative Energy – kVArH-Lag – TZ8" />
+          <OBIS ParamCode="01.00.08.08.00.FF" ParamName="Cumulative Energy – kVArh-Lead" />
+          <OBIS ParamCode="01.00.08.08.01.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ1" />
+          <OBIS ParamCode="01.00.08.08.02.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ2" />
+          <OBIS ParamCode="01.00.08.08.03.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ3" />
+          <OBIS ParamCode="01.00.08.08.04.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ4" />
+          <OBIS ParamCode="01.00.08.08.05.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ5" />
+          <OBIS ParamCode="01.00.08.08.06.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ6" />
+          <OBIS ParamCode="01.00.08.08.07.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ7" />
+          <OBIS ParamCode="01.00.08.08.08.FF" ParamName="Cumulative Energy – kVArH-Lead – TZ8" />
+          <OBIS ParamCode="01.00.02.01.90.FF" ParamName="Average PF – TZ1" />
+          <OBIS ParamCode="01.00.02.01.91.FF" ParamName="Average PF – TZ2" />
+          <OBIS ParamCode="01.00.02.01.92.FF" ParamName="Average PF – TZ3" />
+          <OBIS ParamCode="01.00.02.01.93.FF" ParamName="Average PF – TZ4" />
+          <OBIS ParamCode="01.00.02.01.94.FF" ParamName="Average PF – TZ5" />
+          <OBIS ParamCode="01.00.02.01.95.FF" ParamName="Average PF – TZ6" />
+          <OBIS ParamCode="01.00.02.01.96.FF" ParamName="Average PF – TZ7" />
+          <OBIS ParamCode="01.00.02.01.97.FF" ParamName="Average PF – TZ8" />
+      <!--Puma Meters Average PF Rate Wise-->
+          <OBIS ParamCode="01.00.0D.00.01.FF" ParamName="Average PF – TZ1" />
+          <OBIS ParamCode="01.00.0D.00.02.FF" ParamName="Average PF – TZ2" />
+          <OBIS ParamCode="01.00.0D.00.03.FF" ParamName="Average PF – TZ3" />
+          <OBIS ParamCode="01.00.0D.00.04.FF" ParamName="Average PF – TZ4" />
+          <OBIS ParamCode="01.00.0D.00.05.FF" ParamName="Average PF – TZ5" />
+          <OBIS ParamCode="01.00.0D.00.06.FF" ParamName="Average PF – TZ6" />
+          <OBIS ParamCode="01.00.0D.00.07.FF" ParamName="Average PF – TZ7" />
+          <OBIS ParamCode="01.00.0D.00.08.FF" ParamName="Average PF – TZ8" />
+
+          <OBIS ParamCode="01.00.54.00.01.FF" ParamName="Average PF Export – TZ1" />
+          <OBIS ParamCode="01.00.54.00.02.FF" ParamName="Average PF Export – TZ2" />
+          <OBIS ParamCode="01.00.54.00.03.FF" ParamName="Average PF Export – TZ3" />
+          <OBIS ParamCode="01.00.54.00.04.FF" ParamName="Average PF Export – TZ4" />
+          <OBIS ParamCode="01.00.54.00.05.FF" ParamName="Average PF Export – TZ5" />
+          <OBIS ParamCode="01.00.54.00.06.FF" ParamName="Average PF Export – TZ6" />
+          <OBIS ParamCode="01.00.54.00.07.FF" ParamName="Average PF Export – TZ7" />
+          <OBIS ParamCode="01.00.54.00.08.FF" ParamName="Average PF Export – TZ8" />
+      
+          <OBIS ParamCode="00.00.60.01.8C.FF" ParamName="Reverse Active Energy – kWh" />
+          <OBIS ParamCode="00.00.60.01.8D.FF" ParamName="Reverse Apparent Energy – kVAh" />
+          <OBIS ParamCode="00.00.00.01.02.FF" ParamName="Billing Date" />
+          <OBIS ParamCode="01.00.0B.07.00.FF" ParamName="Phase Current" />
+          <OBIS ParamCode="01.00.0C.07.00.FF" ParamName="Phase Voltage" /> 
+          <OBIS ParamCode="01.00.5B.07.00.FF" ParamName="Neutral Current"/>
+          <OBIS ParamCode="01.00.21.07.00.FF" ParamName="Instant Signed Power Factor" />
+          <OBIS ParamCode="01.00.21.00.00.FF" ParamName="Average PF For Present Month" />
+          <OBIS ParamCode="01.00.01.00.00.FF" ParamName="Present month consumption" />
+          <OBIS ParamCode="01.00.02.08.00.FF" ParamName="Cumulative Export Active Energy" />
+          <OBIS ParamCode="01.00.0A.08.00.FF" ParamName="Cumulative Export Apparent Energy" />
+          <OBIS ParamCode="00.00.5E.5B.09.FF" ParamName="Meter Type" />
+          <OBIS ParamCode="00.00.60.01.DA.FF" ParamName="Fraud Energy (kWh)" />
+          <OBIS ParamCode="00.00.60.02.BD.FF" ParamName="Fraud Energy (kVAh)" />
+          <OBIS ParamCode="01.00.9D.80.80.FF" ParamName="Fraud Energy (kWh) ND" />
+          <OBIS ParamCode="00.00.60.02.95.FF" ParamName="Present Month Consumption" />
+          <OBIS ParamCode="00.00.5E.5B.14.FF" ParamName="Average PF present month in insatantaneous" />
+          <OBIS ParamCode="00.00.60.01.D9.FF" ParamName="Total Power OFF Duration in Minutes For Billing Month " />
+          <OBIS ParamCode="00.00.5E.5B.0D.FF" ParamName="Total Power ON Duration in Minutes" />
+          <!--<OBIS ParamCode="01.00.0C.05.00.FF" ParamName="Average Voltage" />
+          <OBIS ParamCode="01.00.0B.05.00.FF" ParamName="Average Current" />-->
+          <OBIS ParamCode="01.00.0C.1B.00.FF" ParamName="Average Voltage" />
+          <OBIS ParamCode="01.00.0B.1B.00.FF" ParamName="Average Current" />
+          <OBIS ParamCode="01.00.00.02.01.80" ParamName="Cumulative Energy – KVARh – Lag -TZ1" />     
+          <OBIS ParamCode="01.00.00.02.01.81" ParamName="Cumulative Energy – KVARh – Lag -TZ2" />   
+          <OBIS ParamCode="01.00.00.02.01.82" ParamName="Cumulative Energy – KVARh – Lag -TZ3" />   
+          <OBIS ParamCode="01.00.00.02.01.83" ParamName="Cumulative Energy – KVARh – Lag -TZ4" />   
+          <OBIS ParamCode="01.00.00.02.01.84" ParamName="Cumulative Energy – KVARh – Lag -TZ5" />   
+          <OBIS ParamCode="01.00.00.02.01.85" ParamName="Cumulative Energy – KVARh – Lag -TZ6" />   
+          <OBIS ParamCode="01.00.00.02.01.86" ParamName="Cumulative Energy – KVARh – Lag -TZ7" />   
+          <OBIS ParamCode="01.00.00.02.01.87" ParamName="Cumulative Energy – KVARh – Lag -TZ8" />  
+          <OBIS ParamCode="01.00.00.02.01.88" ParamName="Cumulative Energy – KVARh – Lead -TZ1" />  
+          <OBIS ParamCode="01.00.00.02.01.89" ParamName="Cumulative Energy – KVARh – Lead -TZ2" /> 
+          <OBIS ParamCode="01.00.00.02.01.8A" ParamName="Cumulative Energy – KVARh – Lead -TZ3" /> 
+          <OBIS ParamCode="01.00.00.02.01.8B" ParamName="Cumulative Energy – KVARh – Lead -TZ4" /> 
+          <OBIS ParamCode="01.00.00.02.01.8C" ParamName="Cumulative Energy – KVARh – Lead -TZ5" /> 
+          <OBIS ParamCode="01.00.00.02.01.8D" ParamName="Cumulative Energy – KVARh – Lead -TZ6" /> 
+          <OBIS ParamCode="01.00.00.02.01.8E" ParamName="Cumulative Energy – KVARh – Lead -TZ7" /> 
+          <OBIS ParamCode="01.00.00.02.01.8F" ParamName="Cumulative Energy – KVARh – Lead -TZ8" />  
+          <OBIS ParamCode="01.00.00.02.01.90" ParamName="Avg Power Factor – TZ1" />  
+          <OBIS ParamCode="01.00.00.02.01.91" ParamName="Avg Power Factor – TZ2" /> 
+          <OBIS ParamCode="01.00.00.02.01.92" ParamName="Avg Power Factor – TZ3" /> 
+          <OBIS ParamCode="01.00.00.02.01.93" ParamName="Avg Power Factor – TZ4" /> 
+          <OBIS ParamCode="01.00.00.02.01.94" ParamName="Avg Power Factor – TZ5" /> 
+          <OBIS ParamCode="01.00.00.02.01.95" ParamName="Avg Power Factor – TZ6" /> 
+          <OBIS ParamCode="01.00.00.02.01.96" ParamName="Avg Power Factor – TZ7" /> 
+          <OBIS ParamCode="01.00.00.02.01.97" ParamName="Avg Power Factor – TZ8" /> 
+          <OBIS ParamCode="00.00.60.01.C8.FF" ParamName="Cumulative Power ON minutes" /> 
+          <OBIS ParamCode="01.00.0E.1B.00.FF" ParamName="Average Frequency" />
+          <OBIS ParamCode="01.00.00.02.01.99" ParamName="Avg Voltage" />
+          <OBIS ParamCode="01.00.00.02.01.9A" ParamName="Total Current" />
+          <OBIS ParamCode="01.00.00.02.01.9B" ParamName="Total Power Factor" />
+          <OBIS ParamCode="00.00.60.02.96.FF" ParamName="Active Tarrif INR" />
+
+          <OBIS ParamCode="01.01.18.07.00.FF" ParamName="Signed R Phase Active Power" />
+          <OBIS ParamCode="01.01.38.07.00.FF" ParamName="Signed Y Phase Active Power" />
+          <OBIS ParamCode="01.01.4C.07.00.FF" ParamName="Signed B Phase Active Power" />
+          <OBIS ParamCode="00.00.60.01.BF.FF" ParamName="Angle Between Y- R Phase" />
+          <OBIS ParamCode="00.00.60.01.C0.FF" ParamName="Angle Between B- R Phase" />
+          <OBIS ParamCode="00.00.60.01.C1.FF" ParamName="Angle between Two Phase" />
+          <OBIS ParamCode="00.00.60.01.D9.FF" ParamName="Billing Power OFF Hour" />
+          <OBIS ParamCode="00.00.60.01.DD.FF" ParamName="Fraud Energy (kWh)[Mag+SWT+ND]" />
+          <OBIS ParamCode="00.00.60.01.C9.FF" ParamName="Cummulative_No_Load_Duration" />
+
+          <OBIS ParamCode="01.00.17.07.00.FF" ParamName="R Phase Reactive Power" />
+          <OBIS ParamCode="01.00.2B.07.00.FF" ParamName="Y Phase Reactive Power" />
+          <OBIS ParamCode="01.00.3F.07.00.FF" ParamName="B Phase Reactive Power" />
+          <OBIS ParamCode="01.00.01.02.00.FF" ParamName="Cumulative MD – kW" />
+          <OBIS ParamCode="01.00.09.02.00.FF" ParamName="Cumulative MD – kVA" />
+		  <OBIS ParamCode="01.00.01.02.01.FF" ParamName="Last Month Cumulative MD – kW" />
+		  <OBIS ParamCode="01.00.09.02.01.FF" ParamName="Last Month Cumulative MD – kVA" />
+
+
+		<OBIS ParamCode="00.00.60.02.B6.FF" ParamName="R Phase THD Voltage" />
+          <OBIS ParamCode="00.00.60.02.B7.FF" ParamName="Y Phase THD Voltage" />
+          <OBIS ParamCode="00.00.60.02.B8.FF" ParamName="B Phase THD Voltage" />
+          <OBIS ParamCode="00.00.60.02.B9.FF" ParamName="R Phase THD Current" />
+          <OBIS ParamCode="00.00.60.02.BA.FF" ParamName="Y Phase THD Current" />
+          <OBIS ParamCode="00.00.60.02.BB.FF" ParamName="B Phase THD Current" />
+          
+          <!--Parameters for Net Metering-->
+      
+          <OBIS ParamCode="01.00.15.07.00.FF" ParamName="R Phase KW" />
+          <OBIS ParamCode="01.00.29.07.00.FF" ParamName="Y Phase KW" />
+          <OBIS ParamCode="01.00.3D.07.00.FF" ParamName="B Phase KW" />
+      
+          <OBIS ParamCode="01.00.01.07.00.FF" ParamName="Total KW" />
+          <OBIS ParamCode="01.00.8D.80.80.FF" ParamName="Forward KW" />
+          <OBIS ParamCode="01.00.02.07.00.FF" ParamName="Export KW" />
+      
+          <OBIS ParamCode="01.00.17.07.00.FF" ParamName="R Phase KVAR" />
+          <OBIS ParamCode="01.00.2B.07.00.FF" ParamName="Y Phase KVAR" />
+          <OBIS ParamCode="01.00.3F.07.00.FF" ParamName="B Phase KVAR" />      
+          <OBIS ParamCode="01.00.03.07.00.FF" ParamName="Total KVAR" />
+      
+      
+          <OBIS ParamCode="01.00.05.07.00.FF" ParamName="Q1 KVAR" />
+          <OBIS ParamCode="01.00.06.07.00.FF" ParamName="Q2 KVAR" />
+          <OBIS ParamCode="01.00.07.07.00.FF" ParamName="Q3 KVAR" />
+          <OBIS ParamCode="01.00.08.07.00.FF" ParamName="Q4 KVAR" />
+      
+          <OBIS ParamCode="01.00.1D.07.00.FF" ParamName="R Phase KVA" />
+          <OBIS ParamCode="01.00.31.07.00.FF" ParamName="Y Phase KVA" />
+          <OBIS ParamCode="01.00.45.07.00.FF" ParamName="B Phase KVA" />      
+          <OBIS ParamCode="01.00.09.07.00.FF" ParamName="Total KVA" />
+      
+          <OBIS ParamCode="01.00.8E.80.80.FF" ParamName="Forward KVA" />
+          <OBIS ParamCode="01.00.0A.07.00.FF" ParamName="Export KVA" />
+      
+          <OBIS ParamCode="01.00.15.08.00.FF" ParamName="R Phase KWH" />
+          <OBIS ParamCode="01.00.29.08.00.FF" ParamName="Y Phase KWH" />
+          <OBIS ParamCode="01.00.3D.08.00.FF" ParamName="B Phase KWH" />
+
+          <OBIS ParamCode="01.00.01.08.00.FF" ParamName="Cumulative Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.01.FF" ParamName="Rate 1 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.02.FF" ParamName="Rate 2 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.03.FF" ParamName="Rate 3 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.04.FF" ParamName="Rate 4 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.05.FF" ParamName="Rate 5 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.06.FF" ParamName="Rate 6 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.07.FF" ParamName="Rate 7 Absolute KWH" />
+          <OBIS ParamCode="01.00.01.08.08.FF" ParamName="Rate 8 Absolute KWH" />
+
+          <OBIS ParamCode="01.00.8F.80.80.FF" ParamName="Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.81.FF" ParamName="Rate 1 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.82.FF" ParamName="Rate 2 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.83.FF" ParamName="Rate 3 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.84.FF" ParamName="Rate 4 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.85.FF" ParamName="Rate 5 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.86.FF" ParamName="Rate 6 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.87.FF" ParamName="Rate 7 Forward KWH" />
+          <OBIS ParamCode="01.00.8F.80.88.FF" ParamName="Rate 8 Forward KWH" />
+
+      <OBIS ParamCode="01.00.02.08.00.FF" ParamName="Export KWH" />
+      <OBIS ParamCode="01.00.02.08.01.FF" ParamName="Rate 1 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.02.FF" ParamName="Rate 2 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.03.FF" ParamName="Rate 3 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.04.FF" ParamName="Rate 4 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.05.FF" ParamName="Rate 5 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.06.FF" ParamName="Rate 6 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.07.FF" ParamName="Rate 7 Export KWH" />
+      <OBIS ParamCode="01.00.02.08.08.FF" ParamName="Rate 8 Export KWH" />
+
+      <OBIS ParamCode="01.00.09.08.00.FF" ParamName="Cumulative Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.01.FF" ParamName="Rate 1 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.02.FF" ParamName="Rate 2 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.03.FF" ParamName="Rate 3 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.04.FF" ParamName="Rate 4 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.05.FF" ParamName="Rate 5 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.06.FF" ParamName="Rate 6 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.07.FF" ParamName="Rate 7 Absolute KVAh" />
+      <OBIS ParamCode="01.00.09.08.08.FF" ParamName="Rate 8 Absolute KVAh" />
+
+      <OBIS ParamCode="01.00.90.80.80.FF" ParamName="Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.81.FF" ParamName="Rate 1 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.82.FF" ParamName="Rate 2 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.83.FF" ParamName="Rate 3 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.84.FF" ParamName="Rate 4 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.85.FF" ParamName="Rate 5 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.86.FF" ParamName="Rate 6 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.87.FF" ParamName="Rate 7 Forward KVAh" />
+      <OBIS ParamCode="01.00.90.80.88.FF" ParamName="Rate 8 Forward KVAh" />
+
+      <OBIS ParamCode="01.00.0A.08.00.FF" ParamName="Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.01.FF" ParamName="Rate 1 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.02.FF" ParamName="Rate 2 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.03.FF" ParamName="Rate 3 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.04.FF" ParamName="Rate 4 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.05.FF" ParamName="Rate 5 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.06.FF" ParamName="Rate 6 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.07.FF" ParamName="Rate 7 Export KVAH" />
+      <OBIS ParamCode="01.00.0A.08.08.FF" ParamName="Rate 8 Export KVAH" />
+
+      <OBIS ParamCode="01.00.05.08.00.FF" ParamName="Cumulative Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.01.FF" ParamName="Rate 1 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.02.FF" ParamName="Rate 2 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.03.FF" ParamName="Rate 3 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.04.FF" ParamName="Rate 4 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.05.FF" ParamName="Rate 5 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.06.FF" ParamName="Rate 6 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.07.FF" ParamName="Rate 7 Absolute KVARH-Lag" />
+      <OBIS ParamCode="01.00.05.08.08.FF" ParamName="Rate 8 Absolute KVARH-Lag" />
+
+      <OBIS ParamCode="01.00.08.08.00.FF" ParamName="Cumulative Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.01.FF" ParamName="Rate 1 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.02.FF" ParamName="Rate 2 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.03.FF" ParamName="Rate 3 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.04.FF" ParamName="Rate 4 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.05.FF" ParamName="Rate 5 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.06.FF" ParamName="Rate 6 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.07.FF" ParamName="Rate 7 Absolute KVARH-Lead" />
+      <OBIS ParamCode="01.00.08.08.08.FF" ParamName="Rate 8 Absolute KVARH-Lead" />
+
+      <OBIS ParamCode="01.00.91.80.80.FF" ParamName="Cumulative KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.81.FF" ParamName="Rate 1 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.82.FF" ParamName="Rate 2 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.83.FF" ParamName="Rate 3 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.84.FF" ParamName="Rate 4 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.85.FF" ParamName="Rate 5 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.86.FF" ParamName="Rate 6 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.87.FF" ParamName="Rate 7 KVARH-Q1" />
+      <OBIS ParamCode="01.00.91.80.88.FF" ParamName="Rate 8 KVARH-Q1" />
+
+      <OBIS ParamCode="01.00.06.08.00.FF" ParamName="Cumulative KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.01.FF" ParamName="Rate 1 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.02.FF" ParamName="Rate 2 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.03.FF" ParamName="Rate 3 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.04.FF" ParamName="Rate 4 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.05.FF" ParamName="Rate 5 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.06.FF" ParamName="Rate 6 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.07.FF" ParamName="Rate 7 KVARH-Q2" />
+      <OBIS ParamCode="01.00.06.08.08.FF" ParamName="Rate 8 KVARH-Q2" />
+
+      <OBIS ParamCode="01.00.07.08.00.FF" ParamName="Cumulative KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.01.FF" ParamName="Rate 1 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.02.FF" ParamName="Rate 2 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.03.FF" ParamName="Rate 3 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.04.FF" ParamName="Rate 4 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.05.FF" ParamName="Rate 5 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.06.FF" ParamName="Rate 6 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.07.FF" ParamName="Rate 7 KVARH-Q3" />
+      <OBIS ParamCode="01.00.07.08.08.FF" ParamName="Rate 8 KVARH-Q3" />
+
+      <OBIS ParamCode="01.00.92.80.80.FF" ParamName="Cumulative KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.81.FF" ParamName="Rate 1 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.82.FF" ParamName="Rate 2 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.83.FF" ParamName="Rate 3 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.84.FF" ParamName="Rate 4 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.85.FF" ParamName="Rate 5 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.86.FF" ParamName="Rate 6 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.87.FF" ParamName="Rate 7 KVARH-Q4" />
+      <OBIS ParamCode="01.00.92.80.88.FF" ParamName="Rate 8 KVARH-Q4" />
+
+      <OBIS ParamCode="01.00.03.08.00.FF" ParamName="KVARH-Q12" />
+      <OBIS ParamCode="01.00.04.08.00.FF" ParamName="KVARH-Q34" />
+      <OBIS ParamCode="01.00.99.80.80.FF" ParamName="KVARH-Q14" />
+      <OBIS ParamCode="01.00.9A.80.80.FF" ParamName="KVARH-Q23" />
+      <!--<OBIS ParamCode="01.00.01.08.00.FF" ParamName="KVARH-Q14" />
+      <OBIS ParamCode="01.00.02.08.00.FF" ParamName="KVARH-Q23" />-->
+
+      <OBIS ParamCode="01.00.80.08.01.FF" ParamName="Fundamental KWH Absolute" />
+      <OBIS ParamCode="01.00.15.1D.00.FF" ParamName="R Phase Block KWH" />
+      <OBIS ParamCode="01.00.29.1D.00.FF" ParamName="Y Phase Block KWH" />
+      <OBIS ParamCode="01.00.3D.1D.00.FF" ParamName="B Phase Block KWH" />
+      <OBIS ParamCode="01.00.01.1D.00.FF" ParamName="Absolute Block KWH" />
+      <OBIS ParamCode="01.00.93.80.80.FF" ParamName="Forward Block KWH" />
+      <OBIS ParamCode="01.00.02.1D.00.FF" ParamName="Export Block KWH" />
+
+      <OBIS ParamCode="01.00.09.1D.00.FF" ParamName="Absolute Block KVAH" />
+      <OBIS ParamCode="01.00.94.80.80.FF" ParamName="Forward Block KVAH" />
+      <OBIS ParamCode="01.00.0A.1D.00.FF" ParamName="Export Block KVAH" />
+
+      <OBIS ParamCode="01.00.05.1D.00.FF" ParamName="Absolute Block KVARH-Log" />
+      <OBIS ParamCode="01.00.08.1D.00.FF" ParamName="Absolute Block KVARH-Lead" />
+
+      <OBIS ParamCode="01.00.95.80.80.FF" ParamName="Block KVARH-Q1" />
+      <OBIS ParamCode="01.00.06.1D.00.FF" ParamName="Block KVARH-Q2" />
+      <OBIS ParamCode="01.00.07.1D.00.FF" ParamName="Block KVARH-Q3" />
+      <OBIS ParamCode="01.00.96.80.80.FF" ParamName="Block KVARH-Q4" />
+      <OBIS ParamCode="01.00.03.1D.00.FF" ParamName="Block KVARH-Q12" />
+      <OBIS ParamCode="01.00.04.1D.00.FF" ParamName="Block KVARH-Q34" />
+      <OBIS ParamCode="01.00.9B.80.80.FF" ParamName="Block KVARH-Q14" />
+      <OBIS ParamCode="01.00.9C.80.80.FF" ParamName="Block KVARH-Q23" />
+      <!--<OBIS ParamCode="01.00.01.1D.00.FF" ParamName="Block KVARH-Q14" />
+      <OBIS ParamCode="01.00.02.1D.00.FF" ParamName="Block KVARH-Q23" />-->
+      <OBIS ParamCode="01.00.80.1D.01.FF" ParamName="Block Fundamental KWH Absolute" />
+
+      <OBIS ParamCode="01.00.21.07.00.FF" ParamName="R Phase PF" />
+      <OBIS ParamCode="01.00.35.07.00.FF" ParamName="Y Phase PF" />
+      <OBIS ParamCode="01.00.49.07.00.FF" ParamName="B Phase PF" />
+      <OBIS ParamCode="01.00.0D.00.00.FF" ParamName="Total PF" />
+
+      <OBIS ParamCode="01.00.8C.80.80.FF" ParamName="Forward Billing PF" />
+      <OBIS ParamCode="01.00.54.00.00.FF" ParamName="Export Billing PF" />
+
+      <OBIS ParamCode="01.00.0E.07.00.FF" ParamName="Inst. Frequency" />
+      <OBIS ParamCode="01.00.0E.1B.00.FF" ParamName="Inst. Avg. Frequency" />
+	  <OBIS ParamCode="00.00.5E.5B.80.FF" ParamName="Total Power Off duration during LSIP Min" />
+
+		<!--Parameters for Smart Meter-->
+      <OBIS ParamCode="00.00.60.09.80.FF" ParamName="Temperature" />
+      <OBIS ParamCode="01.00.1F.07.80.FF" ParamName="R Phase active Current" />
+      <OBIS ParamCode="01.00.33.07.80.FF" ParamName="Y Phase active Current" />
+      <OBIS ParamCode="01.00.47.07.80.FF" ParamName="B Phase active Current" />
+      <OBIS ParamCode="00.00.60.09.81.FF" ParamName="Average Temperature" />
+      <OBIS ParamCode="01.00.21.1D.00.FF" ParamName="Average R Phase PF" />
+      <OBIS ParamCode="01.00.35.1D.00.FF" ParamName="Average Y Phase PF" />
+      <OBIS ParamCode="01.00.49.1D.00.FF" ParamName="Average B Phase PF" />
+      <OBIS ParamCode="01.00.20.07.7C.FF" ParamName="%THDV R-Phase(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.34.07.7C.FF" ParamName="%THDV Y-Phase(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.48.07.7C.FF" ParamName="%THDV B-Phase(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.1F.07.7C.FF" ParamName="%THDI R-Phase(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.33.07.7C.FF" ParamName="%THDI Y-Phase(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.47.07.7C.FF" ParamName="%THDI B-Phase(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.80.1D.00.FF" ParamName="Total Current" />
+      <OBIS ParamCode="01.00.5B.1D.00.FF" ParamName="Average Neutral current" />
+      <OBIS ParamCode="01.00.80.1B.00.FF" ParamName="Average Phase current" />
+      <OBIS ParamCode="01.00.20.80.7C.FF" ParamName="%THDV R-Phase Average(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.34.80.7C.FF" ParamName="%THDV Y-Phase Average(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.48.80.7C.FF" ParamName="%THDV B-Phase Average(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.1F.80.7C.FF" ParamName="%THDI R-Phase Average(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.33.80.7C.FF" ParamName="%THDI Y-Phase Average(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.47.80.7C.FF" ParamName="%THDI B-Phase Average(up to 11th harmonic)" />
+      <OBIS ParamCode="01.00.0C.1B.80.FF" ParamName="Average Voltage of 3 Phases" />
+      <OBIS ParamCode="01.00.0D.1D.00.FF" ParamName="Average Total Power Factor" />
+      <OBIS ParamCode="00.00.60.0A.80.FF" ParamName="Tamper Flag" />
+      <OBIS ParamCode="00.00.60.80.00.FF" ParamName="Display Parameters Auto Scroll" />
+      <OBIS ParamCode="00.00.60.80.01.FF" ParamName="Display Parameters Push Button" />
+      <OBIS ParamCode="00.00.60.80.02.FF" ParamName="Display Parameters High Resolution Button" />
+
+		<OBIS ParamCode="01.00.51.07.0A.FF" ParamName="Angle Between Y- R Phase voltage" />
+		<OBIS ParamCode="01.00.51.07.14.FF" ParamName="Angle Between B- R Phase voltage" />
+		<OBIS ParamCode="01.00.51.07.80.FF" ParamName="Angle Between Two Phase voltage" />
+
+      <!--<OBIS ParamCode="01.00.20.07.7C.FF" ParamName="THD Voltage R-Phase" />
+      <OBIS ParamCode="01.00.34.07.7C.FF" ParamName="THD Voltage Y-Phase" />
+      <OBIS ParamCode="01.00.48.07.7C.FF" ParamName="THD Voltage B-Phase" />
+
+      <OBIS ParamCode="01.00.1F.07.7C.FF" ParamName="THD Current R-Phase" />
+      <OBIS ParamCode="01.00.33.07.7C.FF" ParamName="THD Current Y-Phase" />
+      <OBIS ParamCode="01.00.47.07.7C.FF" ParamName="THD Current B-Phase" />-->
+      
+      <OBIS ParamCode="01.00.01.08.80.FF" ParamName="Cumulative Energy - kWh Lag" />
+      <OBIS ParamCode="01.00.01.08.81.FF" ParamName="Cumulative Energy - kWh Lead" />
+      <OBIS ParamCode="01.00.09.08.80.FF" ParamName="Cumulative Energy - kVAh Lag" />
+      <OBIS ParamCode="01.00.09.08.81.FF" ParamName="Cumulative Energy - kVAh Lead" />
+      
+      <OBIS ParamCode="00.00.60.09.00.FF" ParamName="aaaaa" />
+  
+    </Class>    
+    <Class ID="4" Name="Extended Register" AttributeCount="5">
+      <Attribute ID="1" Description="Logical Name" />
+      <Attribute ID="2" Description="Value" />
+      <Attribute ID="3" Description="Scaler Unit" />
+      <Attribute ID="4" Description="Status" />
+      <Attribute ID="5" Description="Capture Time" />      
+      <OBIS ParamCode="01.00.01.06.00.FF" ParamName="MD – kW" /> 
+      <OBIS ParamCode="01.00.01.06.01.FF" ParamName="MD – kW – TZ1" /> 
+      <OBIS ParamCode="01.00.01.06.02.FF" ParamName="MD – kW – TZ2" /> 
+      <OBIS ParamCode="01.00.01.06.03.FF" ParamName="MD – kW – TZ3" /> 
+      <OBIS ParamCode="01.00.01.06.04.FF" ParamName="MD – kW – TZ4" />
+      <OBIS ParamCode="01.00.01.06.05.FF" ParamName="MD – kW – TZ5" />
+      <OBIS ParamCode="01.00.01.06.06.FF" ParamName="MD – kW – TZ6" />
+      <OBIS ParamCode="01.00.01.06.07.FF" ParamName="MD – kW – TZ7" />
+      <OBIS ParamCode="01.00.01.06.08.FF" ParamName="MD – kW – TZ8" />
+
+      <OBIS ParamCode="01.00.97.80.80.FF" ParamName="MD – kW Forward" />
+      <OBIS ParamCode="01.00.97.80.81.FF" ParamName="MD – kW Forward – TZ1" />
+      <OBIS ParamCode="01.00.97.80.82.FF" ParamName="MD – kW Forward – TZ2" />
+      <OBIS ParamCode="01.00.97.80.83.FF" ParamName="MD – kW Forward – TZ3" />
+      <OBIS ParamCode="01.00.97.80.84.FF" ParamName="MD – kW Forward – TZ4" />
+      <OBIS ParamCode="01.00.97.80.85.FF" ParamName="MD – kW Forward – TZ5" />
+      <OBIS ParamCode="01.00.97.80.86.FF" ParamName="MD – kW Forward – TZ6" />
+      <OBIS ParamCode="01.00.97.80.87.FF" ParamName="MD – kW Forward – TZ7" />
+      <OBIS ParamCode="01.00.97.80.88.FF" ParamName="MD – kW Forward – TZ8" />
+
+      <OBIS ParamCode="01.00.02.06.00.FF" ParamName="MD – kW Export" />
+      <OBIS ParamCode="01.00.02.06.01.FF" ParamName="MD – kW Export – TZ1" />
+      <OBIS ParamCode="01.00.02.06.02.FF" ParamName="MD – kW Export – TZ2" />
+      <OBIS ParamCode="01.00.02.06.03.FF" ParamName="MD – kW Export – TZ3" />
+      <OBIS ParamCode="01.00.02.06.04.FF" ParamName="MD – kW Export – TZ4" />
+      <OBIS ParamCode="01.00.02.06.05.FF" ParamName="MD – kW Export – TZ5" />
+      <OBIS ParamCode="01.00.02.06.06.FF" ParamName="MD – kW Export – TZ6" />
+      <OBIS ParamCode="01.00.02.06.07.FF" ParamName="MD – kW Export – TZ7" />
+      <OBIS ParamCode="01.00.02.06.08.FF" ParamName="MD – kW Export – TZ8" />
+      
+      <OBIS ParamCode="01.00.09.06.00.FF" ParamName="MD – kVA" />
+      <OBIS ParamCode="01.00.09.06.01.FF" ParamName="MD – kVA – TZ1" />
+      <OBIS ParamCode="01.00.09.06.02.FF" ParamName="MD – kVA – TZ2" />
+      <OBIS ParamCode="01.00.09.06.03.FF" ParamName="MD – kVA – TZ3" />
+      <OBIS ParamCode="01.00.09.06.04.FF" ParamName="MD – kVA – TZ4" />
+      <OBIS ParamCode="01.00.09.06.05.FF" ParamName="MD – kVA – TZ5" />
+      <OBIS ParamCode="01.00.09.06.06.FF" ParamName="MD – kVA – TZ6" />
+      <OBIS ParamCode="01.00.09.06.07.FF" ParamName="MD – kVA – TZ7" />
+      <OBIS ParamCode="01.00.09.06.08.FF" ParamName="MD – kVA – TZ8" />
+
+      <OBIS ParamCode="01.00.98.80.80.FF" ParamName="MD – kVA Forward" />
+      <OBIS ParamCode="01.00.98.80.81.FF" ParamName="MD – kVA Forward – TZ1" />
+      <OBIS ParamCode="01.00.98.80.82.FF" ParamName="MD – kVA Forward – TZ2" />
+      <OBIS ParamCode="01.00.98.80.83.FF" ParamName="MD – kVA Forward – TZ3" />
+      <OBIS ParamCode="01.00.98.80.84.FF" ParamName="MD – kVA Forward – TZ4" />
+      <OBIS ParamCode="01.00.98.80.85.FF" ParamName="MD – kVA Forward – TZ5" />
+      <OBIS ParamCode="01.00.98.80.86.FF" ParamName="MD – kVA Forward – TZ6" />
+      <OBIS ParamCode="01.00.98.80.87.FF" ParamName="MD – kVA Forward – TZ7" />
+      <OBIS ParamCode="01.00.98.80.88.FF" ParamName="MD – kVA Forward – TZ8" />
+
+      <OBIS ParamCode="01.00.0A.06.00.FF" ParamName="MD – kVA Export" />
+      <OBIS ParamCode="01.00.0A.06.01.FF" ParamName="MD – kVA Export – TZ1" />
+      <OBIS ParamCode="01.00.0A.06.02.FF" ParamName="MD – kVA Export – TZ2" />
+      <OBIS ParamCode="01.00.0A.06.03.FF" ParamName="MD – kVA Export – TZ3" />
+      <OBIS ParamCode="01.00.0A.06.04.FF" ParamName="MD – kVA Export – TZ4" />
+      <OBIS ParamCode="01.00.0A.06.05.FF" ParamName="MD – kVA Export – TZ5" />
+      <OBIS ParamCode="01.00.0A.06.06.FF" ParamName="MD – kVA Export – TZ6" />
+      <OBIS ParamCode="01.00.0A.06.07.FF" ParamName="MD – kVA Export – TZ7" />
+      <OBIS ParamCode="01.00.0A.06.08.FF" ParamName="MD – kVA Export – TZ8" />
+      
+      <OBIS ParamCode="00.00.60.01.95.FF" ParamName="Cumulative MD – kW" />
+      <OBIS ParamCode="00.00.60.01.96.FF" ParamName="Cumulative MD – kVA" />
+
+      <OBIS ParamCode="01.00.05.06.00.FF" ParamName="MD - kVAr Lag" />
+      <OBIS ParamCode="01.00.08.06.00.FF" ParamName="MD - kVAr Lead" />
+     
+    </Class>
+  	<Class ID="7" Name="Profile Generic" AttributeCount="8">
+        <Attribute ID="1" Description="Logical Name"/>
+        <Attribute ID="2" Description="Buffer"/>
+        <Attribute ID="3" Description="Capture Object"/>
+        <Attribute ID="4" Description="Capture Period"/>
+        <Attribute ID="5" Description="Sort Method"/>
+        <Attribute ID="6" Description="Sort Object"/>
+        <Attribute ID="7" Description="Entries in Use"/>
+        <Attribute ID="8" Description="Profile Entries"/>
+        <OBIS ParamCode="01.00.5E.5B.00.FF" ParamName="Instantaneous Profile" />
+        <OBIS ParamCode="01.00.62.01.00.FF" ParamName="Billing Profile" />
+        <OBIS ParamCode="01.00.63.01.00.FF" ParamName="Load Profile" />
+        <OBIS ParamCode="00.00.63.62.00.FF" ParamName="Event Profile- Voltage related" />
+        <OBIS ParamCode="00.00.63.62.01.FF" ParamName="Event Profile- Current related" />
+        <OBIS ParamCode="00.00.63.62.02.FF" ParamName="Event Profile- Power related" />
+        <OBIS ParamCode="00.00.63.62.03.FF" ParamName="Event Profile- Transaction related" />
+        <OBIS ParamCode="00.00.63.62.04.FF" ParamName="Event Profile- Others" />
+        <OBIS ParamCode="00.00.63.62.05.FF" ParamName="Event Profile- Non Roll Over related" />
+        <OBIS ParamCode="01.00.5E.5B.03.FF" ParamName="Instantaneous Scalar Units"/>
+        <OBIS ParamCode="01.00.5E.5B.06.FF" ParamName="Billing Scalar Units"/>
+        <OBIS ParamCode="01.00.5E.5B.07.FF" ParamName="Event Profile Scalar Units"/>
+        <OBIS ParamCode="01.00.5E.5B.04.FF" ParamName="Load Profile Scalar Units"/>
+        </Class>
+    <Class ID="8" Name="Clock" AttributeCount="9">
+        <Attribute ID="1" Description="Logical Name" />
+        <Attribute ID="2" Description="Value" />
+        <OBIS ParamCode="00.00.01.00.00.FF" ParamName="Real Time Clock - Date and Time" />
+    </Class>
+    <Class ID="15" Name="Association LN" AttributeCount="9">
+        <Attribute ID="1" Description="Logical Name" />
+        <Attribute ID="2" Description="Object List" />
+        <OBIS ParamCode="00.00.28.00.00.FF" ParamName="Current Association" />
+        <OBIS ParamCode="00.00.28.00.01.FF" ParamName="MR Association" />
+        <OBIS ParamCode="00.00.28.00.02.FF" ParamName="PC Association" />
+        <OBIS ParamCode="00.00.28.00.03.FF" ParamName="US Association" />
+        <OBIS ParamCode="00.00.28.00.05.FF" ParamName="FU Association" />
+    </Class>
+    <Class ID="20" Name="Activity calendar" AttributeCount="10">
+        <Attribute ID="1" Description="Logical Name" />
+        <OBIS ParamCode="00.00.0D.00.00.FF" ParamName="Activity calender" />
+    </Class>
+    <Class ID="22" Name="Single Action Schedule" AttributeCount="4">
+        <Attribute ID="1" Description="Logical Name" />
+        <OBIS ParamCode="00.00.0F.00.00.FF" ParamName="Single Action Schedule" />
+    </Class>
+    <Class ID="23" Name="IEC HDLC setup Class" AttributeCount="9">
+        <Attribute ID="1" Description="Logical Name" />
+        <OBIS ParamCode="00.01.16.00.00.FF" ParamName="IEC HDLC setup class" />
+    </Class>
+    <Class ID="40" Name="Data" AttributeCount="2">
+      <Attribute ID="1" Description="Logical Name" />
+      <Attribute ID="2" Description="Value" />
+      <OBIS ParamCode="00.00.19.09.00.FF" ParamName="Periodic Push Profile" />
+      <OBIS ParamCode="00.04.19.09.00.FF" ParamName="Event Push Profile" />
+    </Class>
+    <Class ID="70" Name="Relay Status class" AttributeCount="2">
+      <Attribute ID="1" Description="Logical Name" />
+      <OBIS ParamCode="00.00.60.03.0A.FF" ParamName="Relay Status" />
+    </Class>
+    <Class ID="71" Name="Load Limit class" AttributeCount="3">
+      <Attribute ID="1" Description="Logical Name" />
+      <OBIS ParamCode="00.00.11.00.00.FF" ParamName="Load Limit in KW" />
+    </Class>
+  </LTCT_3Phase>
+</DLMS>

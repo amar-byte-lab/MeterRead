@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<COSEMEnums>
+
+ 		<Enum ID = "1" >
+			<Unit>a</Unit> 
+			<UnitName>year</UnitName>
+		</Enum>
+		
+		<Enum ID = "2" >
+			<Unit>mo</Unit>
+			<UnitName>month</UnitName>
+		</Enum>
+		
+		<Enum ID = "3" >
+			<Unit>wk</Unit>
+			<UnitName>week</UnitName>
+		</Enum>
+		
+		<Enum ID = "4" >
+			<Unit>d</Unit>
+			<UnitName>day</UnitName>
+		</Enum>
+		
+		<Enum ID = "5" >
+			<Unit>h</Unit>
+			<UnitName>hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "6" >
+			<Unit>min</Unit> 
+			<UnitName>min</UnitName>
+		</Enum>
+		
+		<Enum ID = "7" >
+			<Unit>s</Unit>
+			<UnitName>second</UnitName>
+		</Enum>
+		
+		<Enum ID = "8" >
+			<Unit>degree</Unit> 
+			<UnitName>degree</UnitName>
+		</Enum>
+
+	<Enum ID = "9" >
+		<Unit>°C</Unit>
+		<UnitName>°C</UnitName>
+	</Enum>
+		
+		<Enum ID = "10" >
+			<Unit>currency</Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "11" >
+			<Unit>m</Unit>
+			<UnitName>meter</UnitName>
+		</Enum>
+		
+		<Enum ID = "12" >
+			<Unit>m/s</Unit>
+			<UnitName>meter per second</UnitName>
+		</Enum>
+		
+		<Enum ID = "13" >
+			<Unit>cubic meter</Unit>
+			<UnitName>cubic meter</UnitName>
+		</Enum>
+		
+		<Enum ID = "14" >
+			<Unit>cubic meter</Unit> 
+			<UnitName>cubic meter</UnitName>
+		</Enum>
+		
+		<Enum ID = "15" >
+			<Unit>cubic meter/h</Unit> 
+			<UnitName>cubic meter per hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "16" >
+			<Unit>cubic meter/h</Unit> 
+			<UnitName>cubic meter per hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "17" >
+			<Unit>cubic meter/d</Unit>
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "18" >
+			<Unit>cubic meter/d</Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "19" >
+			<Unit>l</Unit>
+			<UnitName>litre</UnitName>
+		</Enum>
+		
+		<Enum ID = "20" >
+			<Unit>kg</Unit> 
+			<UnitName>kilogram</UnitName>
+		</Enum>
+		
+		<Enum ID = "21" >
+			<Unit>N</Unit> 
+			<UnitName>newton</UnitName>
+		</Enum>
+		
+		<Enum ID = "22" >
+			<Unit>Nm</Unit> 
+			<UnitName>newtonmeter</UnitName>
+		</Enum>
+		
+		<Enum ID = "23" >
+			<Unit>Pa</Unit> 
+			<UnitName>pascal</UnitName>
+		</Enum>
+		
+		<Enum ID = "24" >
+			<Unit>bar</Unit> 
+			<UnitName>bar</UnitName>
+		</Enum>
+		
+		<Enum ID = "25" >
+			<Unit>J</Unit> 
+			<UnitName>joule</UnitName>
+		</Enum>
+		
+		<Enum ID = "26" >
+			<Unit>J/h</Unit> 
+			<UnitName>joule per hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "27" >
+			<Unit>kW</Unit> 
+			<UnitName>watt</UnitName>
+		</Enum>
+		
+		<Enum ID = "28" >
+			<Unit>kVA</Unit> 
+			<UnitName>volt ampere</UnitName>
+		</Enum>
+		
+		<Enum ID = "29" >
+			<Unit>kVAr</Unit> 
+			<UnitName>var</UnitName>
+		</Enum>
+		
+		<Enum ID = "30" >
+			<Unit>kWh</Unit> 
+			<UnitName>watt-hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "31" >
+			<Unit>kVAh</Unit> 
+			<UnitName>volt-ampere-hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "32" >
+			<Unit>kVArh</Unit>
+			<UnitName>var-hour</UnitName>
+		</Enum>
+		
+		<Enum ID = "33" >
+			<Unit>A</Unit>
+			<UnitName>ampere</UnitName>
+		</Enum>
+		
+		<Enum ID = "34" >
+			<Unit>C</Unit>
+			<UnitName>coulomb</UnitName>
+		</Enum>
+		
+		<Enum ID = "35" >
+			<Unit>V</Unit> 
+			<UnitName>volt</UnitName>
+		</Enum>
+		
+		<Enum ID = "36" >
+			<Unit>V/m</Unit>
+			<UnitName>volt per meter</UnitName>
+		</Enum>
+		
+		<Enum ID = "37" >
+			<Unit>F</Unit> 
+			<UnitName>farad</UnitName>
+		</Enum>
+		
+		<Enum ID = "38">
+			<Unit>ohm</Unit> 
+			<UnitName>ohm</UnitName>
+		</Enum>
+		
+		<Enum ID = "39" >
+			<Unit>ohm meter</Unit>
+			<UnitName></UnitName>
+		</Enum>	
+		
+		<Enum ID = "40" >
+			<Unit>Wb</Unit> 
+			<UnitName>weber</UnitName>
+		</Enum>
+			
+		<Enum ID = "41" >
+			<Unit>T</Unit>
+			<UnitName>tesla</UnitName>
+		</Enum>
+		
+		<Enum ID = "42" >
+			<Unit>A/m</Unit> 
+			<UnitName>ampere per meter</UnitName>
+		</Enum>
+		
+		<Enum ID = "43" >
+			<Unit>H</Unit> 
+			<UnitName>henry</UnitName>
+		</Enum>
+		
+		<Enum ID = "44" >
+			<Unit>Hz</Unit> 
+			<UnitName>hertz</UnitName>
+		</Enum>
+		
+		<Enum ID = "45" >
+			<Unit>1/(Wh)"</Unit>
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "46" >
+			<Unit>1/(VArh)"</Unit>
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "47" >
+			<Unit>1/(VAh)"</Unit>
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "48" >
+			<Unit>volt-squared-hours</Unit> 
+			<UnitName>volt-squared-hours</UnitName>
+		</Enum>
+		
+		<Enum ID = "49" >
+			<Unit>ampere-squared-hours</Unit>
+			<UnitName>ampere-squared-hours</UnitName>
+		</Enum>
+		
+		<Enum ID = "50" >
+			<Unit>kg/s</Unit> 
+			<UnitName>kilogram per second</UnitName>
+		</Enum>
+		
+		<Enum ID = "51" >
+			<Unit>S, mho</Unit>
+			<UnitName>siemens</UnitName>
+		</Enum>
+		
+		<Enum ID = "52" >
+			<Unit>K</Unit> 
+			<UnitName>kelvin</UnitName>
+		</Enum>
+		
+		<Enum ID = "53" >
+			<Unit>1/(V squared h)"</Unit>
+			<UnitName></UnitName>
+		</Enum>	
+			
+		<Enum ID = "54" >
+			<Unit>1/(A squared h)"</Unit>
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "55" >
+			<Unit>1/m cube</Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "56">
+			<Unit></Unit>
+			<UnitName> "%" </UnitName>
+		</Enum>
+		
+		<Enum ID = "57" >
+			<Unit>Ah</Unit>
+			<UnitName>Ampere-hour</UnitName>
+		</Enum>
+
+		<Enum ID = "60" >
+			<Unit>Wh/m cube</Unit>
+			<UnitName>3,6*1000J/m cube</UnitName>
+		</Enum>
+		
+		<Enum ID = "61" >
+			<Unit>J/m cube</Unit>
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "62" >
+			<Unit>Mol %"</Unit> 
+			<UnitName>mole percent</UnitName>
+		</Enum>
+			
+		<Enum ID = "63" >
+			<Unit>g/m cube</Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "64" >
+			<Unit>Pa s</Unit> 
+			<UnitName>pascal second</UnitName>
+		</Enum>
+		
+		<Enum ID = "65" >
+			<Unit>J/kg</Unit> 
+			<UnitName>Joule/kilogram</UnitName>
+		</Enum>
+		
+		<Enum ID = "70" >
+			<Unit>dBm</Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "253">
+			<Unit></Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "254" >
+			<Unit></Unit> 
+			<UnitName></UnitName>
+		</Enum>
+		
+		<Enum ID = "255" >
+			<Unit> </Unit> 
+			<UnitName></UnitName>
+		</Enum>	
+
+</COSEMEnums>

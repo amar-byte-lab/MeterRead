@@ -1,0 +1,187 @@
+<?xml version="1.0" standalone="yes"?>
+<InstantScalar>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.31.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.33.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Power Factor - R phase</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.53.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Power Factor - Y phase</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.73.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Power Factor - B phase</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Three Phase Power Factor - PF</ParameterName>
+    <Scale>-4</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.14.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Frequency</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>Hz</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Neutral Power</ParameterName>
+    <Scale>-5</Scale>
+    <Unit>kVA</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Phase Power</ParameterName>
+    <Scale>-5</Scale>
+    <Unit>kW</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.3.7.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Signed Reactive Power - kvar (+ Lag; - Lead)</ParameterName>
+    <Scale>-5</Scale>
+    <Unit>kvar</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.94.91.8.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative power-failure duration</ParameterName>
+    <Scale>0</Scale>
+    <Unit>min</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kWh</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kvarh - Lag</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kvarh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kvarh - Lead</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kvarh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Cumulative Energy - kVAh</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kVAh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.2.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName> Cumulative Export Active Energy</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.10.8.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName> Cumulative Export Apparent Energy</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kVAh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>MD – kW</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kW</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>MD – kVA</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>kVA</Unit>
+  </DLMS>
+</InstantScalar>

@@ -1,0 +1,63 @@
+<?xml version="1.0" standalone="yes"?>
+<CompartmentWiseCounts>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Voltage compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Current compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Power Fail compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Transaction compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.9.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Other compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.10.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Non Rollover compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.11.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Control compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.12.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Utility Specific compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.13.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Digital compartment Count</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>1.0.96.128.14.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Mode of operation for load switch Count</ParameterName>
+  </DLMS>
+</CompartmentWiseCounts>

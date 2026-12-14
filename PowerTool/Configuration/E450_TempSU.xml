@@ -1,0 +1,99 @@
+<?xml version="1.0" standalone="yes"?>
+<TempSU>
+  <DLMS>
+    <Class>8</Class>
+    <ObisCode>0.0.1.0.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Real Time Clock - Date and Time</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>1</Class>
+    <ObisCode>0.0.96.1.152.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Tamper Status Flag</ParameterName>
+    <Scale>0</Scale>
+    <Unit />
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.31.27.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IR</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.51.27.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IY</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.71.27.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Current - IB</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>A</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.32.27.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VRN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.52.27.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VYN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.72.27.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Voltage - VBN</ParameterName>
+    <Scale>-2</Scale>
+    <Unit>V</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.29.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Block Energy - kWh</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>kWh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.29.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Block Energy - kvarh - lag</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>kvarh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.29.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Block Energy - kvarh - lead</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>kvarh</Unit>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.29.0.255</ObisCode>
+    <Attribute>3</Attribute>
+    <ParameterName>Block Energy - kVAh</ParameterName>
+    <Scale>-3</Scale>
+    <Unit>kVAh</Unit>
+  </DLMS>
+</TempSU>

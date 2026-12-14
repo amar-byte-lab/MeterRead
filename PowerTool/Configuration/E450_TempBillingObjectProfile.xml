@@ -1,0 +1,519 @@
+<?xml version="1.0" standalone="yes"?>
+<BillingScalar>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.0.1.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Billing Date</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>System Power Factor for billing period</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kWh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.1.8.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kWh – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kVAh</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.9.8.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVAH – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.0.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.1.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.2.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.3.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.4.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.5.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.6.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.7.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kW – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.1.6.8.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kW – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.0.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.1.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.2.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.3.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.4.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.5.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.6.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.7.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>MD – kVA – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>1.0.9.6.8.255</ObisCode>
+    <Attribute>5</Attribute>
+    <ParameterName>MD – kVA – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kvarh - Lag</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.5.8.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lag – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.0.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy - kvarh - Lead</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.8.8.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative Energy – kVArH-Lead – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.1.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ1</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.2.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ2</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.3.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ3</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.4.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ4</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.5.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ5</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.6.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ6</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.7.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ7</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>1.0.13.0.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Average PF – TZ8</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.94.91.8.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative power-failure duration</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>3</Class>
+    <ObisCode>0.0.94.91.9.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Meter Type</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>0.0.96.1.149.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative MD – kW</ParameterName>
+  </DLMS>
+  <DLMS>
+    <Class>4</Class>
+    <ObisCode>0.0.96.1.150.255</ObisCode>
+    <Attribute>2</Attribute>
+    <ParameterName>Cumulative MD – kVA</ParameterName>
+  </DLMS>
+</BillingScalar>

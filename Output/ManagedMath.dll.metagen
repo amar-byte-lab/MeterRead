@@ -1,0 +1,20 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly ManagedMath, Version=1.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class ManagedMath.Class1: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    p_securityLibEncrypt(Byte, Byte[], UInt16, Byte[], UInt32 IsLong, Byte[]&, Byte[], UInt16, Byte[], UInt32 IsLong, Byte[]&, UInt32 IsLong, Byte): PrivateScope, Public, HideBySig
+    p_securityLibDecrypt(Byte, Byte[], UInt16, Byte[]&, UInt32 IsLong, Byte[], Byte[], UInt16, Byte[], UInt32 IsLong, Byte[]&, UInt32 IsLong, Byte): PrivateScope, Public, HideBySig
+    p_securityStepwiseEncDec(mbedtls_gcm_context*, Byte, Byte, String, UInt16, UInt32 IsLong, String, UInt16, String, UInt32 IsLong, String, String, UInt32 IsLong, String, Byte, Byte): PrivateScope, Public, HideBySig
+    p_securityLibHash(Byte, String, UInt16, String): PrivateScope, Public, HideBySig
+    p_securityAESUnwrap(String, Int32, String, String): PrivateScope, Public, HideBySig
+    p_securityAESWrap(Byte[], Byte[], Byte[]&): PrivateScope, Public, HideBySig
